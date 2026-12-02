@@ -1,0 +1,3405 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "mochi_cat",
+      "name": "Mèo Mochi Mập",
+      "stickers": [
+        {
+          "id": "bi_mochi_cat_xin_chao",
+          "name": "Mèo chào bạn",
+          "file": "packs/mochi_cat/xin_chao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "xin chào",
+            "chào",
+            "hello",
+            "👋"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_cuoi_xiu",
+          "name": "Mèo cười lăn lộn",
+          "file": "packs/mochi_cat/cuoi_xiu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "cười xỉu",
+            "haha",
+            "hihi",
+            "😂",
+            "🤣"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_om_tim",
+          "name": "Mèo ôm tim",
+          "file": "packs/mochi_cat/om_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "yêu",
+            "thả tim",
+            "thương",
+            "❤️"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_tang_hoa",
+          "name": "Mèo tặng hoa",
+          "file": "packs/mochi_cat/tang_hoa.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "tặng hoa",
+            "năn nỉ",
+            "yêu",
+            "🌸"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_khoc_loc",
+          "name": "Mèo khóc thác đổ",
+          "file": "packs/mochi_cat/khoc_loc.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "khóc",
+            "huhu",
+            "buồn",
+            "😭"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_doi_roi",
+          "name": "Mèo dỗi quay lưng",
+          "file": "packs/mochi_cat/doi_roi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "dỗi",
+            "giận",
+            "cáu",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_xin_loi",
+          "name": "Mèo chắp tay xin lỗi",
+          "file": "packs/mochi_cat/xin_loi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "xin lỗi",
+            "sorry",
+            "sr",
+            "🙇"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_het_pin",
+          "name": "Mèo xỉu hết pin",
+          "file": "packs/mochi_cat/het_pin.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "mệt",
+            "hết pin",
+            "oải",
+            "😩"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_vui_mung",
+          "name": "Mèo ăn mừng",
+          "file": "packs/mochi_cat/vui_mung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "chúc mừng",
+            "vui quá",
+            "tuyệt vời",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_tra_sua",
+          "name": "Mèo uống trà sữa",
+          "file": "packs/mochi_cat/tra_sua.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "trà sữa",
+            "ts",
+            "thèm",
+            "🧋"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_deadline",
+          "name": "Mèo chạy deadline",
+          "file": "packs/mochi_cat/deadline.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "deadline",
+            "dl",
+            "đi làm",
+            "ot",
+            "💻"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_ok_luon",
+          "name": "Mèo OK luôn",
+          "file": "packs/mochi_cat/ok_luon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "ok",
+            "okela",
+            "đồng ý",
+            "👍"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_ngu_ngon",
+          "name": "Mèo ngủ say",
+          "file": "packs/mochi_cat/ngu_ngon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "ngủ ngon",
+            "buồn ngủ",
+            "g9",
+            "😴",
+            "🌙"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_het_hon",
+          "name": "Mèo hết hồn",
+          "file": "packs/mochi_cat/het_hon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "hết hồn",
+            "sốc",
+            "bất ngờ",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_an_mi",
+          "name": "Mèo ăn mì ngon",
+          "file": "packs/mochi_cat/an_mi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "ăn cơm",
+            "đói",
+            "mì",
+            "🍜"
+          ]
+        },
+        {
+          "id": "bi_mochi_cat_tam_biet",
+          "name": "Mèo tạm biệt",
+          "file": "packs/mochi_cat/tam_biet.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo mochi",
+            "tạm biệt",
+            "bye",
+            "pp",
+            "👋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sugar_bears",
+      "name": "Gấu Kem Ngọt Ngào",
+      "stickers": [
+        {
+          "id": "bi_sugar_bears_om_chat",
+          "name": "Gấu ôm chặt",
+          "file": "packs/sugar_bears/om_chat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "ôm",
+            "ôm chặt",
+            "yêu",
+            "🤗"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_thom_ma",
+          "name": "Gấu thơm má",
+          "file": "packs/sugar_bears/thom_ma.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "hôn",
+            "thơm má",
+            "yêu",
+            "😘"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_tha_tim",
+          "name": "Gấu thả tim đôi",
+          "file": "packs/sugar_bears/tha_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "yêu",
+            "thả tim",
+            "thương",
+            "❤️"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_an_ui",
+          "name": "Gấu xoa đầu an ủi",
+          "file": "packs/sugar_bears/an_ui.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "an ủi",
+            "ngoan xinh yêu",
+            "thương",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_do_danh",
+          "name": "Gấu dỗ dành",
+          "file": "packs/sugar_bears/do_danh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "dỗi",
+            "đừng giận",
+            "xin lỗi",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_ngu_ngon",
+          "name": "Gấu ngủ ngon",
+          "file": "packs/sugar_bears/ngu_ngon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "ngủ ngon",
+            "g9",
+            "chúc ngủ ngon",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_chao_sang",
+          "name": "Gấu chào buổi sáng",
+          "file": "packs/sugar_bears/chao_sang.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "chào buổi sáng",
+            "xin chào",
+            "☀️"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_tang_hoa",
+          "name": "Gấu tặng hoa",
+          "file": "packs/sugar_bears/tang_hoa.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "tặng hoa",
+            "yêu",
+            "💐"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_nhay_vui",
+          "name": "Gấu nhảy vui",
+          "file": "packs/sugar_bears/nhay_vui.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "vui",
+            "quẩy",
+            "chúc mừng",
+            "🎶"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_cuoi_tit_mat",
+          "name": "Gấu cười tít mắt",
+          "file": "packs/sugar_bears/cuoi_tit_mat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "haha",
+            "cười",
+            "vui quá",
+            "😂"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_ngai_ngung",
+          "name": "Gấu ngại ngùng",
+          "file": "packs/sugar_bears/ngai_ngung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "ngại",
+            "ngượng",
+            "😳"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_di_choi",
+          "name": "Gấu đi chơi",
+          "file": "packs/sugar_bears/di_choi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "đi chơi",
+            "chill",
+            "yêu",
+            "💕"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_sinh_nhat",
+          "name": "Gấu mừng sinh nhật",
+          "file": "packs/sugar_bears/sinh_nhat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "sinh nhật",
+            "hpbd",
+            "cmsn",
+            "🎂"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_cong_nhau",
+          "name": "Gấu cõng nhau",
+          "file": "packs/sugar_bears/cong_nhau.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "thương",
+            "đi chơi",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_an_banh",
+          "name": "Gấu ăn bánh chung",
+          "file": "packs/sugar_bears/an_banh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "ăn",
+            "ngon",
+            "🍰"
+          ]
+        },
+        {
+          "id": "bi_sugar_bears_tam_biet",
+          "name": "Gấu tạm biệt",
+          "file": "packs/sugar_bears/tam_biet.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu kem",
+            "tạm biệt",
+            "bye",
+            "pp",
+            "👋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chubby_duck",
+      "name": "Vịt Bông Lầy Lội",
+      "stickers": [
+        {
+          "id": "bi_chubby_duck_mat_do_cafe",
+          "name": "Vịt mặt đơ uống cafe",
+          "file": "packs/chubby_duck/mat_do_cafe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "vô tri",
+            "cà phê",
+            "mặt đơ",
+            "☕"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_hong_bien",
+          "name": "Vịt ăn dưa hóng biến",
+          "file": "packs/chubby_duck/hong_bien.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "hóng biến",
+            "ăn dưa",
+            "hóng drama",
+            "🍉"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_cuoi_lan",
+          "name": "Vịt cười lăn lộn",
+          "file": "packs/chubby_duck/cuoi_lan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "cười xỉu",
+            "haha",
+            "🤣",
+            "😂"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_het_cuu",
+          "name": "Vịt xỉu hết cứu",
+          "file": "packs/chubby_duck/het_cuu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "hết cứu",
+            "toang rồi",
+            "bất lực",
+            "💀"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_soc_nang",
+          "name": "Vịt sốc nặng",
+          "file": "packs/chubby_duck/soc_nang.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "sốc",
+            "hết hồn",
+            "trời ơi",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_xin_loi",
+          "name": "Vịt quỳ xin lỗi",
+          "file": "packs/chubby_duck/xin_loi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "xin lỗi",
+            "năn nỉ",
+            "sorry",
+            "🙏"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_okela",
+          "name": "Vịt OK kép",
+          "file": "packs/chubby_duck/okela.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "okela",
+            "ok",
+            "đồng ý",
+            "👍"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_tuc_gian",
+          "name": "Vịt đập bàn cáu",
+          "file": "packs/chubby_duck/tuc_gian.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "giận",
+            "cáu",
+            "tức",
+            "😡"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_che_nha",
+          "name": "Vịt chê không chịu",
+          "file": "packs/chubby_duck/che_nha.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "chê",
+            "không chịu",
+            "từ chối",
+            "👎"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_ke_di",
+          "name": "Vịt nhún vai kệ đi",
+          "file": "packs/chubby_duck/ke_di.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "kệ",
+            "mặc kệ",
+            "bơ đi",
+            "🤷"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_do_mo_hoi",
+          "name": "Vịt toát mồ hôi",
+          "file": "packs/chubby_duck/do_mo_hoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "lo",
+            "ngại",
+            "deadline",
+            "😅"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_ngau_loi",
+          "name": "Vịt đeo kính ngầu",
+          "file": "packs/chubby_duck/ngau_loi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "ngầu",
+            "đỉnh",
+            "chất",
+            "😎"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_quay_len",
+          "name": "Vịt quẩy hết mình",
+          "file": "packs/chubby_duck/quay_len.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "quẩy",
+            "vui",
+            "cố lên",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_an_bap",
+          "name": "Vịt ăn bắp hóng drama",
+          "file": "packs/chubby_duck/an_bap.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "hóng biến",
+            "ăn",
+            "🍿"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_buon_thiu",
+          "name": "Vịt ngồi góc buồn thiu",
+          "file": "packs/chubby_duck/buon_thiu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "buồn",
+            "tủi thân",
+            "chán",
+            "😢"
+          ]
+        },
+        {
+          "id": "bi_chubby_duck_tam_biet",
+          "name": "Vịt vẫy cánh bye",
+          "file": "packs/chubby_duck/tam_biet.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vịt bông",
+            "bye",
+            "tạm biệt",
+            "👋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office_corgi",
+      "name": "Cún Corgi Công Sở",
+      "stickers": [
+        {
+          "id": "bi_office_corgi_deadline",
+          "name": "Corgi chạy deadline",
+          "file": "packs/office_corgi/deadline.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "deadline",
+            "dl",
+            "đi làm",
+            "ot",
+            "💻"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_ca_phe_sang",
+          "name": "Corgi cần cà phê",
+          "file": "packs/office_corgi/ca_phe_sang.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "cà phê",
+            "cf",
+            "mệt",
+            "buồn ngủ",
+            "☕"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_nhan_luong",
+          "name": "Corgi mừng lương về",
+          "file": "packs/office_corgi/nhan_luong.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "lương",
+            "tiền",
+            "giàu",
+            "💰"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_kiet_suc",
+          "name": "Corgi gục bàn kiệt sức",
+          "file": "packs/office_corgi/kiet_suc.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "mệt mỏi",
+            "kiệt sức",
+            "oải",
+            "😩"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_duyet_luon",
+          "name": "Corgi duyệt luôn",
+          "file": "packs/office_corgi/duyet_luon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "duyệt",
+            "ok",
+            "chốt đơn",
+            "👍"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_di_tre",
+          "name": "Corgi chạy hớt hải",
+          "file": "packs/office_corgi/di_tre.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "đang tới",
+            "tới liền",
+            "trễ giờ",
+            "🏃"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_tan_lam",
+          "name": "Corgi tan làm vui",
+          "file": "packs/office_corgi/tan_lam.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "tan làm",
+            "vui",
+            "công sở",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_chill_nhac",
+          "name": "Corgi đeo tai nghe chill",
+          "file": "packs/office_corgi/chill_nhac.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "chill",
+            "nhạc",
+            "🎧"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_co_len",
+          "name": "Corgi gồng cố lên",
+          "file": "packs/office_corgi/co_len.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "cố lên",
+            "mạnh mẽ",
+            "💪"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_hop_buon_ngu",
+          "name": "Corgi ngáp họp dài",
+          "file": "packs/office_corgi/hop_buon_ngu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "họp",
+            "buồn ngủ",
+            "chán",
+            "🥱"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_y_tuong",
+          "name": "Corgi nảy ý tưởng",
+          "file": "packs/office_corgi/y_tuong.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "ý tưởng",
+            "đỉnh",
+            "💡"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_vo_tay",
+          "name": "Corgi vỗ tay khen",
+          "file": "packs/office_corgi/vo_tay.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "vỗ tay",
+            "giỏi quá",
+            "tuyệt vời",
+            "👏"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_xin_nghi_phep",
+          "name": "Corgi xin nghỉ phép",
+          "file": "packs/office_corgi/xin_nghi_phep.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "xin lỗi",
+            "năn nỉ",
+            "nghỉ phép",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_sep_goi",
+          "name": "Corgi giật mình sếp gọi",
+          "file": "packs/office_corgi/sep_goi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "sếp",
+            "hết hồn",
+            "sốc",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_vo_dich",
+          "name": "Corgi nhận cúp",
+          "file": "packs/office_corgi/vo_dich.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "vô địch",
+            "giỏi quá",
+            "🏆"
+          ]
+        },
+        {
+          "id": "bi_office_corgi_cuoi_tuan",
+          "name": "Corgi chill cuối tuần",
+          "file": "packs/office_corgi/cuoi_tuan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "corgi",
+            "cuối tuần",
+            "nghỉ lễ",
+            "chill",
+            "😌"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pastel_bunny",
+      "name": "Thỏ Bông Nũng Nịu",
+      "stickers": [
+        {
+          "id": "bi_pastel_bunny_xin_chao",
+          "name": "Thỏ vẫy tay chào",
+          "file": "packs/pastel_bunny/xin_chao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "xin chào",
+            "chào",
+            "hello",
+            "👋"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_ngai_ngung",
+          "name": "Thỏ che tai ngại",
+          "file": "packs/pastel_bunny/ngai_ngung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "ngại",
+            "dễ thương",
+            "😳"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_nan_ni",
+          "name": "Thỏ mắt long lanh",
+          "file": "packs/pastel_bunny/nan_ni.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "năn nỉ",
+            "thương",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_ngu_say",
+          "name": "Thỏ ôm gấu ngủ",
+          "file": "packs/pastel_bunny/ngu_say.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "ngủ ngon",
+            "g9",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_tang_qua",
+          "name": "Thỏ ôm hộp quà",
+          "file": "packs/pastel_bunny/tang_qua.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "quà",
+            "sinh nhật",
+            "🎁"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_vui_mung",
+          "name": "Thỏ nhảy ăn mừng",
+          "file": "packs/pastel_bunny/vui_mung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "vui",
+            "chúc mừng",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_hon_gio",
+          "name": "Thỏ hôn gió",
+          "file": "packs/pastel_bunny/hon_gio.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "hôn",
+            "thơm má",
+            "yêu",
+            "😘"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_doi_roi",
+          "name": "Thỏ phồng má dỗi",
+          "file": "packs/pastel_bunny/doi_roi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "dỗi",
+            "giận",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_co_vu",
+          "name": "Thỏ vỗ tay cổ vũ",
+          "file": "packs/pastel_bunny/co_vu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "cố lên",
+            "vỗ tay",
+            "👏"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_khoc_nhe",
+          "name": "Thỏ ôm gối khóc",
+          "file": "packs/pastel_bunny/khoc_nhe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "khóc",
+            "buồn",
+            "😢"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_uong_tra",
+          "name": "Thỏ uống trà chiều",
+          "file": "packs/pastel_bunny/uong_tra.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "trà",
+            "chill",
+            "☕"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_doc_sach",
+          "name": "Thỏ đọc sách",
+          "file": "packs/pastel_bunny/doc_sach.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "học",
+            "đọc sách",
+            "📚"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_tang_hoa",
+          "name": "Thỏ tặng hoa cúc",
+          "file": "packs/pastel_bunny/tang_hoa.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "hoa",
+            "cảm ơn",
+            "🌼"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_ok_ne",
+          "name": "Thỏ OK dễ thương",
+          "file": "packs/pastel_bunny/ok_ne.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "ok",
+            "đồng ý",
+            "👌"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_giat_minh",
+          "name": "Thỏ giật mình",
+          "file": "packs/pastel_bunny/giat_minh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "hết hồn",
+            "bất ngờ",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_pastel_bunny_li_xi",
+          "name": "Thỏ chúc tết lì xì",
+          "file": "packs/pastel_bunny/li_xi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "thỏ bông",
+            "tết",
+            "lì xì",
+            "chúc mừng năm mới",
+            "🧧"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capybara_chill",
+      "name": "Capybara Chill Phết",
+      "stickers": [
+        {
+          "id": "bi_capybara_chill_suong_chill",
+          "name": "Capybara ngâm suối nóng",
+          "file": "packs/capybara_chill/suong_chill.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "chill",
+            "nghỉ lễ",
+            "😌"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_tra_sua",
+          "name": "Capybara uống trà sữa",
+          "file": "packs/capybara_chill/tra_sua.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "trà sữa",
+            "ts",
+            "🧋"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_mac_ke_doi",
+          "name": "Capybara mặc kệ đời",
+          "file": "packs/capybara_chill/mac_ke_doi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "kệ",
+            "mặc kệ",
+            "vô tri",
+            "😐"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_an_dua",
+          "name": "Capybara ôm dưa hấu",
+          "file": "packs/capybara_chill/an_dua.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "hóng biến",
+            "ăn dưa",
+            "🍉"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_buon_ngu",
+          "name": "Capybara ngủ gật",
+          "file": "packs/capybara_chill/buon_ngu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "buồn ngủ",
+            "ngủ ngon",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_ngau_loi",
+          "name": "Capybara kính râm ngầu",
+          "file": "packs/capybara_chill/ngau_loi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "ngầu",
+            "đỉnh",
+            "😎"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_tha_tim",
+          "name": "Capybara thả tim nhỏ",
+          "file": "packs/capybara_chill/tha_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "yêu",
+            "thả tim",
+            "❤️"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_xin_chao",
+          "name": "Capybara vẫy tay chào",
+          "file": "packs/capybara_chill/xin_chao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "chào",
+            "xin chào",
+            "👋"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_an_quyt",
+          "name": "Capybara ăn quýt ngon",
+          "file": "packs/capybara_chill/an_quyt.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "ăn",
+            "ngon",
+            "🍊"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_cho_vit",
+          "name": "Capybara cõng vịt con",
+          "file": "packs/capybara_chill/cho_vit.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "vịt",
+            "đi chơi",
+            "🐥"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_di_bien",
+          "name": "Capybara đi biển",
+          "file": "packs/capybara_chill/di_bien.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "du lịch",
+            "đi chơi",
+            "🏖️"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_doc_sach",
+          "name": "Capybara đọc sách chill",
+          "file": "packs/capybara_chill/doc_sach.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "chill",
+            "đọc sách",
+            "📚"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_bat_ngo",
+          "name": "Capybara bất ngờ nhẹ",
+          "file": "packs/capybara_chill/bat_ngo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "ủa",
+            "bất ngờ",
+            "😮"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_ok_chill",
+          "name": "Capybara OK bình thản",
+          "file": "packs/capybara_chill/ok_chill.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "ok",
+            "đồng ý",
+            "👍"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_ca_phe",
+          "name": "Capybara cà phê sáng",
+          "file": "packs/capybara_chill/ca_phe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "cà phê",
+            "cf",
+            "☕"
+          ]
+        },
+        {
+          "id": "bi_capybara_chill_tam_biet",
+          "name": "Capybara tạm biệt",
+          "file": "packs/capybara_chill/tam_biet.gif",
+          "mime": "image/gif",
+          "terms": [
+            "capybara",
+            "bye",
+            "tạm biệt",
+            "👋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vn_pop_stickers",
+      "name": "Chat Việt Sinh Động",
+      "stickers": [
+        {
+          "id": "bi_vn_pop_stickers_okela",
+          "name": "OKELA!",
+          "file": "packs/vn_pop_stickers/okela.gif",
+          "mime": "image/gif",
+          "terms": [
+            "okela",
+            "ok",
+            "đồng ý",
+            "được rồi",
+            "👍"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_dang_toi",
+          "name": "ĐANG TỚI!",
+          "file": "packs/vn_pop_stickers/dang_toi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "đang tới",
+            "tới liền",
+            "chờ xíu",
+            "đang đi",
+            "🏃"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_het_cuu",
+          "name": "HẾT CỨU",
+          "file": "packs/vn_pop_stickers/het_cuu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hết cứu",
+            "toang rồi",
+            "bó tay",
+            "cạn lời",
+            "💀"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_ua_gi_dzo",
+          "name": "ỦA GÌ DZỢ?",
+          "file": "packs/vn_pop_stickers/ua_gi_dzo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "ủa",
+            "ủa gì vậy",
+            "hỏi chấm",
+            "không hiểu",
+            "❓"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_chot_don",
+          "name": "CHỐT ĐƠN",
+          "file": "packs/vn_pop_stickers/chot_don.gif",
+          "mime": "image/gif",
+          "terms": [
+            "chốt đơn",
+            "chốt",
+            "ok",
+            "duyệt",
+            "👍"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_cam_on",
+          "name": "CẢM ƠN NHA",
+          "file": "packs/vn_pop_stickers/cam_on.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cảm ơn",
+            "cám ơn",
+            "tks",
+            "thank you",
+            "🙏"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_xin_loi",
+          "name": "XIN LỖI MÀ",
+          "file": "packs/vn_pop_stickers/xin_loi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "xin lỗi",
+            "sorry",
+            "sr",
+            "tủi thân",
+            "🙇"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_mai_dinh",
+          "name": "MÃI ĐỈNH",
+          "file": "packs/vn_pop_stickers/mai_dinh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mãi đỉnh",
+            "đỉnh",
+            "quá đỉnh",
+            "tuyệt vời",
+            "🔥"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_hong_bien",
+          "name": "HÓNG BIẾN",
+          "file": "packs/vn_pop_stickers/hong_bien.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hóng biến",
+            "hóng drama",
+            "ăn dưa",
+            "🍿",
+            "🍉"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_xu_ca_na",
+          "name": "XU CÀ NA",
+          "file": "packs/vn_pop_stickers/xu_ca_na.gif",
+          "mime": "image/gif",
+          "terms": [
+            "xu cà na",
+            "xui xẻo",
+            "buồn",
+            "😭"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_deadline",
+          "name": "DEADLINE DÍ",
+          "file": "packs/vn_pop_stickers/deadline.gif",
+          "mime": "image/gif",
+          "terms": [
+            "deadline",
+            "dl",
+            "chạy deadline",
+            "ot",
+            "đi làm",
+            "💻"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_di_ngu",
+          "name": "ĐI NGỦ THÔI",
+          "file": "packs/vn_pop_stickers/di_ngu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "đi ngủ",
+            "ngủ ngon",
+            "buồn ngủ",
+            "g9",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_tra_sua",
+          "name": "TRÀ SỮA KO?",
+          "file": "packs/vn_pop_stickers/tra_sua.gif",
+          "mime": "image/gif",
+          "terms": [
+            "trà sữa",
+            "ts",
+            "uống trà sữa",
+            "🧋"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_het_pin",
+          "name": "HẾT PIN RỒI",
+          "file": "packs/vn_pop_stickers/het_pin.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hết pin",
+            "mệt",
+            "kiệt sức",
+            "🔋"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_yeu_lam",
+          "name": "YÊU LẮM Á",
+          "file": "packs/vn_pop_stickers/yeu_lam.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "thương",
+            "yêu lắm",
+            "❤️",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_vn_pop_stickers_bye_nhe",
+          "name": "BYE NHÉ!",
+          "file": "packs/vn_pop_stickers/bye_nhe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "bye",
+            "tạm biệt",
+            "pp",
+            "bb",
+            "👋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lop_cat",
+      "name": "Mèo Tai Cụp Làm Nũng",
+      "stickers": [
+        {
+          "id": "bi_lop_cat_keo_ao",
+          "name": "Mèo kéo áo năn nỉ",
+          "file": "packs/lop_cat/keo_ao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "năn nỉ",
+            "làm nũng",
+            "xin lỗi",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_dui_ma",
+          "name": "Mèo dụi má nhớ nhung",
+          "file": "packs/lop_cat/dui_ma.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "nhớ",
+            "nhớ quá",
+            "thương",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_doi_be",
+          "name": "Mèo giơ tay đòi bế",
+          "file": "packs/lop_cat/doi_be.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "ôm",
+            "bế",
+            "đòi bế",
+            "🤗"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_ngong_cho",
+          "name": "Mèo thò đầu ngóng chờ",
+          "file": "packs/lop_cat/ngong_cho.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "chờ",
+            "nhớ",
+            "alo",
+            "👀"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_an_va",
+          "name": "Mèo lăn ra ăn vạ",
+          "file": "packs/lop_cat/an_va.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "không chịu",
+            "ăn vạ",
+            "dỗi",
+            "😭"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_gai_dau",
+          "name": "Mèo gãi đầu ngượng",
+          "file": "packs/lop_cat/gai_dau.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "ngại",
+            "xin lỗi",
+            "sorry",
+            "😅"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_om_chan",
+          "name": "Mèo ôm chân níu kéo",
+          "file": "packs/lop_cat/om_chan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "đừng đi",
+            "níu kéo",
+            "nhớ",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_xoa_dau",
+          "name": "Mèo đòi xoa đầu",
+          "file": "packs/lop_cat/xoa_dau.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "ngoan xinh yêu",
+            "xoa đầu",
+            "thương",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_lop_cat_biu_moi",
+          "name": "Mèo bĩu môi đòi dỗ",
+          "file": "packs/lop_cat/biu_moi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo tai cụp",
+            "tủi thân",
+            "dỗi",
+            "đừng giận",
+            "😢"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poodle_tea",
+      "name": "Cún Poodle Trà Sữa",
+      "stickers": [
+        {
+          "id": "bi_poodle_tea_vay_duoi",
+          "name": "Cún vẫy đuôi đón về",
+          "file": "packs/poodle_tea/vay_duoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "cún",
+            "chào",
+            "mừng",
+            "👋"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_vuong_mien",
+          "name": "Cún dâng vương miện",
+          "file": "packs/poodle_tea/vuong_mien.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "đỉnh",
+            "mãi đỉnh",
+            "tuyệt vời",
+            "👑"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_cam_loa",
+          "name": "Cún cầm loa cổ vũ",
+          "file": "packs/poodle_tea/cam_loa.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "cố lên",
+            "cổ vũ",
+            "fighting",
+            "📣"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_tung_hoa",
+          "name": "Cún tung hoa chúc mừng",
+          "file": "packs/poodle_tea/tung_hoa.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "chúc mừng",
+            "tuyệt vời",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_dap_tay",
+          "name": "Cún đập tay high-five",
+          "file": "packs/poodle_tea/dap_tay.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "ok",
+            "chốt",
+            "tuyệt vời",
+            "🙌"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_sung_bai",
+          "name": "Cún mắt sao ngưỡng mộ",
+          "file": "packs/poodle_tea/sung_bai.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "giỏi quá",
+            "đỉnh",
+            "ngưỡng mộ",
+            "🤩"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_ban_tim",
+          "name": "Cún bắn tim liên thanh",
+          "file": "packs/poodle_tea/ban_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "yêu",
+            "thả tim",
+            "thương",
+            "❤️"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_cam_on",
+          "name": "Cún cúi đầu cảm ơn",
+          "file": "packs/poodle_tea/cam_on.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "cảm ơn",
+            "cám ơn",
+            "tks",
+            "🙏"
+          ]
+        },
+        {
+          "id": "bi_poodle_tea_cup_vang",
+          "name": "Cún giơ cúp xuất sắc",
+          "file": "packs/poodle_tea/cup_vang.gif",
+          "mime": "image/gif",
+          "terms": [
+            "poodle",
+            "giỏi quá",
+            "vô địch",
+            "🏆"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bao_panda",
+      "name": "Gấu Trúc Bánh Bao",
+      "stickers": [
+        {
+          "id": "bi_bao_panda_them_an",
+          "name": "Gấu trúc thèm chảy dãi",
+          "file": "packs/bao_panda/them_an.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "thèm",
+            "đói",
+            "ngon",
+            "🤤"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_om_lau",
+          "name": "Gấu trúc ôm nồi lẩu",
+          "file": "packs/bao_panda/om_lau.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "ăn",
+            "lẩu",
+            "đói bụng",
+            "🍲"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_go_bat",
+          "name": "Gấu trúc gõ bát kêu đói",
+          "file": "packs/bao_panda/go_bat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "đói",
+            "đói bụng",
+            "ăn cơm",
+            "🍚"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_nhai_banh",
+          "name": "Gấu trúc nhai phồng má",
+          "file": "packs/bao_panda/nhai_banh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "ngon",
+            "ăn",
+            "😋"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_no_lan",
+          "name": "Gấu trúc no căng bụng",
+          "file": "packs/bao_panda/no_lan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "no",
+            "chill",
+            "😌"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_tra_sua",
+          "name": "Gấu trúc mời trà sữa",
+          "file": "packs/bao_panda/tra_sua.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "trà sữa",
+            "ts",
+            "uống trà sữa",
+            "🧋"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_an_vung",
+          "name": "Gấu trúc ăn vụng bánh",
+          "file": "packs/bao_panda/an_vung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "ăn",
+            "bánh",
+            "tinh nghịch",
+            "🍰"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_an_pho",
+          "name": "Gấu trúc húp mì phở",
+          "file": "packs/bao_panda/an_pho.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "ăn cơm",
+            "mì",
+            "phở",
+            "🍜"
+          ]
+        },
+        {
+          "id": "bi_bao_panda_bung_do_an",
+          "name": "Gấu trúc bưng đồ ăn vặt",
+          "file": "packs/bao_panda/bung_do_an.gif",
+          "mime": "image/gif",
+          "terms": [
+            "gấu trúc",
+            "ăn",
+            "đi ăn",
+            "🍔"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peach_fox",
+      "name": "Cáo Hồng Tai To",
+      "stickers": [
+        {
+          "id": "bi_peach_fox_che_duoi",
+          "name": "Cáo lấy đuôi che mặt",
+          "file": "packs/peach_fox/che_duoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "ngại",
+            "ngượng",
+            "😳"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_chot_tay",
+          "name": "Cáo chọt tay ngập ngừng",
+          "file": "packs/peach_fox/chot_tay.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "ngại",
+            "làm ơn",
+            "năn nỉ",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_lap_lo",
+          "name": "Cáo lấp ló nhìn trộm",
+          "file": "packs/peach_fox/lap_lo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "nhớ",
+            "nhìn trộm",
+            "👀"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_cai_hoa",
+          "name": "Cáo cài hoa làm điệu",
+          "file": "packs/peach_fox/cai_hoa.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "xinh",
+            "dễ thương",
+            "🌸"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_boc_khoi",
+          "name": "Cáo đỏ mặt bốc khói",
+          "file": "packs/peach_fox/boc_khoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "ngại quá",
+            "yêu",
+            "😳"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_thu_tinh",
+          "name": "Cáo viết thư tình",
+          "file": "packs/peach_fox/thu_tinh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "nhắn tin",
+            "yêu",
+            "💌"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_tang_hong",
+          "name": "Cáo tặng hoa thẹn thùng",
+          "file": "packs/peach_fox/tang_hong.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "tặng hoa",
+            "yêu",
+            "🌹"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_nhan_tin",
+          "name": "Cáo ôm điện thoại cười",
+          "file": "packs/peach_fox/nhan_tin.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "nhắn tin",
+            "vui",
+            "yêu",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_peach_fox_nhay_sao",
+          "name": "Cáo nhảy chân sáo",
+          "file": "packs/peach_fox/nhay_sao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cáo hồng",
+            "vui quá",
+            "yêu",
+            "✨"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mochi_seal",
+      "name": "Hải Cẩu Mochi",
+      "stickers": [
+        {
+          "id": "bi_mochi_seal_gai_bung",
+          "name": "Hải cẩu nằm gãi bụng",
+          "file": "packs/mochi_seal/gai_bung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "lười",
+            "chill",
+            "😌"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_ken_chan",
+          "name": "Hải cẩu cuộn chăn kén",
+          "file": "packs/mochi_seal/ken_chan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "ngủ",
+            "lạnh",
+            "ngủ ngon",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_chay_dai",
+          "name": "Hải cẩu tan chảy trên sàn",
+          "file": "packs/mochi_seal/chay_dai.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "mệt",
+            "oải",
+            "lười",
+            "😩"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_tat_bao_thuc",
+          "name": "Hải cẩu tắt báo thức",
+          "file": "packs/mochi_seal/tat_bao_thuc.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "buồn ngủ",
+            "ngủ nướng",
+            "⏰"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_luot_dt",
+          "name": "Hải cẩu nằm bấm điện thoại",
+          "file": "packs/mochi_seal/luot_dt.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "chill",
+            "rảnh",
+            "📱"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_vay_luoi",
+          "name": "Hải cẩu vẫy vây siêu lười",
+          "file": "packs/mochi_seal/vay_luoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "chào",
+            "bye",
+            "lười",
+            "👋"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_mat_na_ngu",
+          "name": "Hải cẩu ngủ gục gối ôm",
+          "file": "packs/mochi_seal/mat_na_ngu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "ngủ ngon",
+            "g9",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_nhin_tran",
+          "name": "Hải cẩu nhìn trần suy tư",
+          "file": "packs/mochi_seal/nhin_tran.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "chán",
+            "mặc kệ",
+            "vô tri",
+            "😐"
+          ]
+        },
+        {
+          "id": "bi_mochi_seal_do_ap",
+          "name": "Hải cẩu gượng rồi đổ ập",
+          "file": "packs/mochi_seal/do_ap.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hải cẩu",
+            "hết pin",
+            "mệt",
+            "kiệt sức",
+            "🔋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rosy_pig",
+      "name": "Heo Hồng Mũm Mĩm",
+      "stickers": [
+        {
+          "id": "bi_rosy_pig_phong_ma",
+          "name": "Heo phồng má dỗi",
+          "file": "packs/rosy_pig/phong_ma.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "dỗi",
+            "giận",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_quay_lung",
+          "name": "Heo khoanh tay liếc trộm",
+          "file": "packs/rosy_pig/quay_lung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "dỗi",
+            "chê",
+            "lạnh nhạt",
+            "😒"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_dam_chan",
+          "name": "Heo dậm chân bình bịch",
+          "file": "packs/rosy_pig/dam_chan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "không chịu",
+            "tức",
+            "giận",
+            "😡"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_tia_set",
+          "name": "Heo lườm tia sét ghen",
+          "file": "packs/rosy_pig/tia_set.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "cáu",
+            "giận",
+            "ghen",
+            "😠"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_lam_bam",
+          "name": "Heo ngồi lẩm bẩm cáu",
+          "file": "packs/rosy_pig/lam_bam.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "bực",
+            "giận",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_nem_goi",
+          "name": "Heo ném gối bông",
+          "file": "packs/rosy_pig/nem_goi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "dỗi",
+            "bực",
+            "tức",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_cham_khan",
+          "name": "Heo chấm khăn tủi thân",
+          "file": "packs/rosy_pig/cham_khan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "tủi thân",
+            "khóc",
+            "buồn",
+            "😢"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_day_nhe",
+          "name": "Heo đẩy nhẹ kiểu thôi đi",
+          "file": "packs/rosy_pig/day_nhe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "thôi đi",
+            "chê",
+            "không",
+            "🙅"
+          ]
+        },
+        {
+          "id": "bi_rosy_pig_choc_ma",
+          "name": "Heo bị chọc má hết dỗi",
+          "file": "packs/rosy_pig/choc_ma.gif",
+          "mime": "image/gif",
+          "terms": [
+            "heo hồng",
+            "hết giận",
+            "cười",
+            "thương",
+            "🥰"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheeky_squirrel",
+      "name": "Sóc Nhỏ Má Phính",
+      "stickers": [
+        {
+          "id": "bi_cheeky_squirrel_nghe_len",
+          "name": "Sóc áp tai nghe lén",
+          "file": "packs/cheeky_squirrel/nghe_len.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "hóng biến",
+            "nghe lén",
+            "👂"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_kinh_lup",
+          "name": "Sóc cầm kính lúp soi",
+          "file": "packs/cheeky_squirrel/kinh_lup.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "soi",
+            "hóng biến",
+            "🔍"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_can_hat",
+          "name": "Sóc ăn hạt hóng drama",
+          "file": "packs/cheeky_squirrel/can_hat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "hóng biến",
+            "hóng drama",
+            "ăn dưa",
+            "🌻"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_ha_hoc",
+          "name": "Sóc há hốc bất ngờ",
+          "file": "packs/cheeky_squirrel/ha_hoc.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "sốc",
+            "trời ơi",
+            "ủa",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_buon_chuyen",
+          "name": "Sóc gọi điện buôn chuyện",
+          "file": "packs/cheeky_squirrel/buon_chuyen.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "nhắn tin",
+            "alo",
+            "hóng biến",
+            "📞"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_ghi_chep",
+          "name": "Sóc ghi chép hóng tin",
+          "file": "packs/cheeky_squirrel/ghi_chep.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "ghi chú",
+            "hóng biến",
+            "📝"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_chi_tay",
+          "name": "Sóc chỉ tay phát hiện",
+          "file": "packs/cheeky_squirrel/chi_tay.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "ủa",
+            "kìa",
+            "bất ngờ",
+            "👉"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_thi_tham",
+          "name": "Sóc thì thầm bí mật",
+          "file": "packs/cheeky_squirrel/thi_tham.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "bí mật",
+            "suỵt",
+            "🤫"
+          ]
+        },
+        {
+          "id": "bi_cheeky_squirrel_vo_dui",
+          "name": "Sóc vỗ đùi cười lớn",
+          "file": "packs/cheeky_squirrel/vo_dui.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sóc nhỏ",
+            "haha",
+            "cười xỉu",
+            "buồn cười",
+            "😂"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "healing_otter",
+      "name": "Rái Cá Ôm Tim",
+      "stickers": [
+        {
+          "id": "bi_healing_otter_dap_chan",
+          "name": "Rái cá đắp chăn ấm",
+          "file": "packs/healing_otter/dap_chan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "thương",
+            "ngủ ngon",
+            "an ủi",
+            "🤗"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_ca_cao",
+          "name": "Rái cá mời ca cao nóng",
+          "file": "packs/healing_otter/ca_cao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "cà phê",
+            "ấm áp",
+            "cảm ơn",
+            "☕"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_xoa_lung",
+          "name": "Rái cá vỗ về an ủi",
+          "file": "packs/healing_otter/xoa_lung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "an ủi",
+            "đừng buồn",
+            "thương",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_bang_ca_nhan",
+          "name": "Rái cá dán băng an ủi",
+          "file": "packs/healing_otter/bang_ca_nhan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "thương",
+            "an ủi",
+            "bình an",
+            "🩹"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_che_o",
+          "name": "Rái cá che ô lá sen",
+          "file": "packs/healing_otter/che_o.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "che chở",
+            "mưa",
+            "thương",
+            "☂️"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_ngoi_sao",
+          "name": "Rái cá tặng sao may mắn",
+          "file": "packs/healing_otter/ngoi_sao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "cố lên",
+            "may mắn",
+            "tuyệt vời",
+            "🌟"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_lang_nghe",
+          "name": "Rái cá chăm chú lắng nghe",
+          "file": "packs/healing_otter/lang_nghe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "nghe",
+            "thương",
+            "an ủi",
+            "💛"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_lau_nuoc_mat",
+          "name": "Rái cá đưa khăn lau lệ",
+          "file": "packs/healing_otter/lau_nuoc_mat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "đừng khóc",
+            "an ủi",
+            "thương",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_healing_otter_che_cho",
+          "name": "Rái cá dang tay che chở",
+          "file": "packs/healing_otter/che_cho.gif",
+          "mime": "image/gif",
+          "terms": [
+            "rái cá",
+            "ôm",
+            "thương",
+            "yêu",
+            "🤗"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluffy_penguin",
+      "name": "Cánh Cụt Bông Xù",
+      "stickers": [
+        {
+          "id": "bi_fluffy_penguin_deo_balo",
+          "name": "Cánh cụt đeo balo đi chơi",
+          "file": "packs/fluffy_penguin/deo_balo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "đi chơi",
+            "du lịch",
+            "🎒"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_co_ro_lanh",
+          "name": "Cánh cụt quấn khăn lạnh",
+          "file": "packs/fluffy_penguin/co_ro_lanh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "lạnh",
+            "mùa đông",
+            "🧣"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_quat_mini",
+          "name": "Cánh cụt cầm quạt nóng",
+          "file": "packs/fluffy_penguin/quat_mini.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "nóng",
+            "mệt",
+            "🥵"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_phao_boi",
+          "name": "Cánh cụt nổi phao bơi chill",
+          "file": "packs/fluffy_penguin/phao_boi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "nghỉ lễ",
+            "đi biển",
+            "chill",
+            "🏖️"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_chup_anh",
+          "name": "Cánh cụt chụp ảnh check-in",
+          "file": "packs/fluffy_penguin/chup_anh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "chụp ảnh",
+            "đi chơi",
+            "📷"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_thoi_ken",
+          "name": "Cánh cụt thổi kèn tiệc",
+          "file": "packs/fluffy_penguin/thoi_ken.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "sinh nhật",
+            "chúc mừng",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_dap_xe",
+          "name": "Cánh cụt đạp xe tung tăng",
+          "file": "packs/fluffy_penguin/dap_xe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "đi chơi",
+            "đang tới",
+            "🚲"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_ngam_sao",
+          "name": "Cánh cụt ngắm pháo hoa",
+          "file": "packs/fluffy_penguin/ngam_sao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "tết",
+            "chúc mừng năm mới",
+            "✨"
+          ]
+        },
+        {
+          "id": "bi_fluffy_penguin_keo_vali",
+          "name": "Cánh cụt kéo vali nghỉ lễ",
+          "file": "packs/fluffy_penguin/keo_vali.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cánh cụt",
+            "du lịch",
+            "nghỉ phép",
+            "🧳"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_dog_duo",
+      "name": "Cặp Đôi Mèo & Cún",
+      "stickers": [
+        {
+          "id": "bi_cat_dog_duo_cong_nhau",
+          "name": "Cún cõng mèo đi dạo",
+          "file": "packs/cat_dog_duo/cong_nhau.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "đi chơi",
+            "thương",
+            "yêu",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_veo_ma",
+          "name": "Mèo véo má cún mềm",
+          "file": "packs/cat_dog_duo/veo_ma.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "dễ thương",
+            "yêu",
+            "😘"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_chung_o",
+          "name": "Chung một chiếc ô mưa",
+          "file": "packs/cat_dog_duo/chung_o.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "yêu",
+            "mưa",
+            "thương",
+            "☂️"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_dut_an",
+          "name": "Cún đút dâu cho mèo",
+          "file": "packs/cat_dog_duo/dut_an.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "ăn",
+            "thương",
+            "yêu",
+            "🍓"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_tranh_chan",
+          "name": "Ôm nhau ngủ chung chăn",
+          "file": "packs/cat_dog_duo/tranh_chan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "ngủ ngon",
+            "g9",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_goi_bung",
+          "name": "Mèo gối đầu bụng cún",
+          "file": "packs/cat_dog_duo/goi_bung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "chill",
+            "thương",
+            "yêu",
+            "💕"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_be_vac",
+          "name": "Cún bế vác mèo lúc dỗi",
+          "file": "packs/cat_dog_duo/be_vac.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "dỗi",
+            "ôm",
+            "cười",
+            "😂"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_cung_tran",
+          "name": "Hai đứa cụng trán thân mật",
+          "file": "packs/cat_dog_duo/cung_tran.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "yêu",
+            "thương",
+            "❤️"
+          ]
+        },
+        {
+          "id": "bi_cat_dog_duo_ngam_sao",
+          "name": "Tựa vai ngắm sao đêm",
+          "file": "packs/cat_dog_duo/ngam_sao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "mèo và cún",
+            "ngủ ngon",
+            "yêu",
+            "🌙"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noto_cam_xuc",
+      "name": "Cảm Xúc Động",
+      "stickers": [
+        {
+          "id": "bi_noto_cam_xuc_cuoi_xiu",
+          "name": "Cười xỉu",
+          "file": "packs/noto_cam_xuc/cuoi_xiu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cười xỉu",
+            "cười lăn",
+            "haha",
+            "hihi",
+            "😂",
+            "🤣"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_cuoi_ra_nuoc_mat",
+          "name": "Cười ra nước mắt",
+          "file": "packs/noto_cam_xuc/cuoi_ra_nuoc_mat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cười ra nước mắt",
+            "buồn cười",
+            "haha",
+            "🤣",
+            "😂"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_cuoi_tuoi",
+          "name": "Cười tươi",
+          "file": "packs/noto_cam_xuc/cuoi_tuoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vui",
+            "cười tươi",
+            "vui vẻ",
+            "😄",
+            "😀"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_cuoi_hi_hi",
+          "name": "Cười hihi",
+          "file": "packs/noto_cam_xuc/cuoi_hi_hi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cười",
+            "hihi",
+            "nhe răng",
+            "😁"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_nhay_mat",
+          "name": "Nháy mắt",
+          "file": "packs/noto_cam_xuc/nhay_mat.gif",
+          "mime": "image/gif",
+          "terms": [
+            "nháy mắt",
+            "tinh nghịch",
+            "ok",
+            "😉"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_mat_trai_tim",
+          "name": "Mắt trái tim",
+          "file": "packs/noto_cam_xuc/mat_trai_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "thích",
+            "đẹp quá",
+            "😍"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_hon_gio",
+          "name": "Hôn gió",
+          "file": "packs/noto_cam_xuc/hon_gio.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hôn",
+            "thơm",
+            "yêu",
+            "😘"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_khoc_to",
+          "name": "Khóc huhu",
+          "file": "packs/noto_cam_xuc/khoc_to.gif",
+          "mime": "image/gif",
+          "terms": [
+            "khóc",
+            "buồn",
+            "huhu",
+            "😭",
+            "😢"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_buon_ba",
+          "name": "Buồn bã",
+          "file": "packs/noto_cam_xuc/buon_ba.gif",
+          "mime": "image/gif",
+          "terms": [
+            "buồn",
+            "tủi thân",
+            "rưng rưng",
+            "😢"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_gian_du",
+          "name": "Giận dữ",
+          "file": "packs/noto_cam_xuc/gian_du.gif",
+          "mime": "image/gif",
+          "terms": [
+            "giận",
+            "cáu",
+            "tức",
+            "😡",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_boc_hoi",
+          "name": "Bốc khói",
+          "file": "packs/noto_cam_xuc/boc_hoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "bực",
+            "dỗi",
+            "cáu",
+            "😤"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_soc_no_nao",
+          "name": "Sốc nổ não",
+          "file": "packs/noto_cam_xuc/soc_no_nao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sốc",
+            "bất ngờ",
+            "trời ơi",
+            "🤯",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_kinh_ngac",
+          "name": "Kinh ngạc",
+          "file": "packs/noto_cam_xuc/kinh_ngac.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hết hồn",
+            "sốc",
+            "sợ quá",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_buon_ngu",
+          "name": "Buồn ngủ",
+          "file": "packs/noto_cam_xuc/buon_ngu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "ngủ",
+            "ngủ ngon",
+            "buồn ngủ",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_nguong_ngung",
+          "name": "Ngượng ngùng",
+          "file": "packs/noto_cam_xuc/nguong_ngung.gif",
+          "mime": "image/gif",
+          "terms": [
+            "ngại",
+            "xin lỗi",
+            "năn nỉ",
+            "🥺"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_ngau_loi",
+          "name": "Ngầu lòi",
+          "file": "packs/noto_cam_xuc/ngau_loi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "ngầu",
+            "chất",
+            "đỉnh",
+            "😎"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_suy_nghi",
+          "name": "Suy nghĩ",
+          "file": "packs/noto_cam_xuc/suy_nghi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "nghĩ",
+            "ủa",
+            "thắc mắc",
+            "🤔"
+          ]
+        },
+        {
+          "id": "bi_noto_cam_xuc_im_lang",
+          "name": "Suỵt im lặng",
+          "file": "packs/noto_cam_xuc/im_lang.gif",
+          "mime": "image/gif",
+          "terms": [
+            "suỵt",
+            "im lặng",
+            "bí mật",
+            "🤫"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluent_anim_feelings",
+      "name": "3D Cảm Xúc",
+      "stickers": [
+        {
+          "id": "bi_fluent_anim_feelings_cuoi_lan",
+          "name": "Cười lăn lộn",
+          "file": "packs/fluent_anim_feelings/cuoi_lan.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cười xỉu",
+            "haha",
+            "🤣",
+            "😂"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_cuoi_tuoi",
+          "name": "Cười rạng rỡ",
+          "file": "packs/fluent_anim_feelings/cuoi_tuoi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "vui",
+            "cười",
+            "😁",
+            "😄"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_cuoi_te_ghe",
+          "name": "Cười té ghế",
+          "file": "packs/fluent_anim_feelings/cuoi_te_ghe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cười",
+            "haha",
+            "😂"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_cuoi_nguong",
+          "name": "Cười ngại",
+          "file": "packs/fluent_anim_feelings/cuoi_nguong.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cười trừ",
+            "ngại",
+            "😅"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_khoc_lon",
+          "name": "Khóc lớn",
+          "file": "packs/fluent_anim_feelings/khoc_lon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "khóc",
+            "huhu",
+            "buồn",
+            "😭"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_buon_thiu",
+          "name": "Buồn thiu",
+          "file": "packs/fluent_anim_feelings/buon_thiu.gif",
+          "mime": "image/gif",
+          "terms": [
+            "buồn",
+            "chán",
+            "😔"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_nin_khoc",
+          "name": "Rưng rưng",
+          "file": "packs/fluent_anim_feelings/nin_khoc.gif",
+          "mime": "image/gif",
+          "terms": [
+            "tủi thân",
+            "ngại",
+            "🥹"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_gian_tim",
+          "name": "Giận đỏ mặt",
+          "file": "packs/fluent_anim_feelings/gian_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "giận",
+            "cáu",
+            "😡"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_chui_the",
+          "name": "Cáu gắt",
+          "file": "packs/fluent_anim_feelings/chui_the.gif",
+          "mime": "image/gif",
+          "terms": [
+            "tức",
+            "cáu",
+            "🤬"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_mat_do",
+          "name": "Mặt đơ",
+          "file": "packs/fluent_anim_feelings/mat_do.gif",
+          "mime": "image/gif",
+          "terms": [
+            "cạn lời",
+            "chán",
+            "😑",
+            "😐"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_hoa_da",
+          "name": "Sốc há hốc",
+          "file": "packs/fluent_anim_feelings/hoa_da.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sốc",
+            "bất ngờ",
+            "😲"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_la_het",
+          "name": "Hết hồn",
+          "file": "packs/fluent_anim_feelings/la_het.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hết hồn",
+            "sợ",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_ngu_say",
+          "name": "Ngủ say",
+          "file": "packs/fluent_anim_feelings/ngu_say.gif",
+          "mime": "image/gif",
+          "terms": [
+            "ngủ",
+            "ngủ ngon",
+            "😴"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_ngao_ngop",
+          "name": "Chóng mặt",
+          "file": "packs/fluent_anim_feelings/ngao_ngop.gif",
+          "mime": "image/gif",
+          "terms": [
+            "xỉu",
+            "chóng mặt",
+            "😵",
+            "😵‍💫"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_suy_nghi",
+          "name": "Đang nghĩ",
+          "file": "packs/fluent_anim_feelings/suy_nghi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "nghĩ",
+            "ủa",
+            "🤔"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_feelings_no_nao",
+          "name": "Nổ não",
+          "file": "packs/fluent_anim_feelings/no_nao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "sốc",
+            "nổ não",
+            "🤯"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluent_anim_hearts",
+      "name": "3D Yêu Thương",
+      "stickers": [
+        {
+          "id": "bi_fluent_anim_hearts_tim_do",
+          "name": "Tim đỏ",
+          "file": "packs/fluent_anim_hearts/tim_do.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "thả tim",
+            "❤️"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_tim_hong",
+          "name": "Tim hồng",
+          "file": "packs/fluent_anim_hearts/tim_hong.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "dễ thương",
+            "🩷"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_tim_lap_lanh",
+          "name": "Tim lấp lánh",
+          "file": "packs/fluent_anim_hearts/tim_lap_lanh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "lấp lánh",
+            "💖"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_tim_boc_chay",
+          "name": "Tim rực cháy",
+          "file": "packs/fluent_anim_hearts/tim_boc_chay.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "đam mê",
+            "❤️‍🔥"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_tim_ten_ban",
+          "name": "Trúng tiếng sét",
+          "file": "packs/fluent_anim_hearts/tim_ten_ban.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "thích",
+            "💘"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_tim_dap",
+          "name": "Tim rung rinh",
+          "file": "packs/fluent_anim_hearts/tim_dap.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "hồi hộp",
+            "💓"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_hai_tim",
+          "name": "Hai trái tim",
+          "file": "packs/fluent_anim_hearts/hai_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "thương",
+            "💕"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_tim_vo",
+          "name": "Tim vỡ",
+          "file": "packs/fluent_anim_hearts/tim_vo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "buồn",
+            "tan vỡ",
+            "💔"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_thu_tinh",
+          "name": "Thư yêu thương",
+          "file": "packs/fluent_anim_hearts/thu_tinh.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "nhắn tin",
+            "💌"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_om_nhau",
+          "name": "Ôm nhau",
+          "file": "packs/fluent_anim_hearts/om_nhau.gif",
+          "mime": "image/gif",
+          "terms": [
+            "ôm",
+            "an ủi",
+            "thương",
+            "🫂"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_mat_tim",
+          "name": "Mắt trái tim",
+          "file": "packs/fluent_anim_hearts/mat_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "đẹp quá",
+            "😍"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_day_tim",
+          "name": "Đầy yêu thương",
+          "file": "packs/fluent_anim_hearts/day_tim.gif",
+          "mime": "image/gif",
+          "terms": [
+            "yêu",
+            "ngoan xinh yêu",
+            "🥰"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_hon_gio",
+          "name": "Hôn gió",
+          "file": "packs/fluent_anim_hearts/hon_gio.gif",
+          "mime": "image/gif",
+          "terms": [
+            "hôn",
+            "thơm",
+            "😘"
+          ]
+        },
+        {
+          "id": "bi_fluent_anim_hearts_mat_sao",
+          "name": "Mê mẩn",
+          "file": "packs/fluent_anim_hearts/mat_sao.gif",
+          "mime": "image/gif",
+          "terms": [
+            "đỉnh",
+            "thích",
+            "🤩"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blobfox_anim",
+      "name": "Blobfox Động",
+      "stickers": [
+        {
+          "id": "bi_blobfox_anim_bongo_hyper",
+          "name": "Cáo gõ trống cực sung",
+          "file": "packs/blobfox_anim/bongo_hyper.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "vui",
+            "quẩy",
+            "cố lên",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_bongo",
+          "name": "Cáo gõ trống",
+          "file": "packs/blobfox_anim/bongo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "vui",
+            "nhạc",
+            "😄"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_bongo_het_hon",
+          "name": "Cáo gõ trống hết hồn",
+          "file": "packs/blobfox_anim/bongo_het_hon.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "sốc",
+            "hết hồn",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_dundundun",
+          "name": "Cáo căng thẳng",
+          "file": "packs/blobfox_anim/dundundun.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "sốc",
+            "hóng biến",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_dundundun_owo",
+          "name": "Cáo bất ngờ",
+          "file": "packs/blobfox_anim/dundundun_owo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "ủa",
+            "hóng biến",
+            "😮"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_hyper_cafe",
+          "name": "Cáo quẩy cà phê",
+          "file": "packs/blobfox_anim/hyper_cafe.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "cà phê",
+            "tỉnh táo",
+            "☕"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_hyper_vui",
+          "name": "Cáo phấn khích",
+          "file": "packs/blobfox_anim/hyper_vui.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "vui quá",
+            "quẩy",
+            "🎉"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_hyper_owo",
+          "name": "Cáo háo hức",
+          "file": "packs/blobfox_anim/hyper_owo.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "thích",
+            "háo hức",
+            "😍"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_hyper_om",
+          "name": "Cáo cuộn chăn",
+          "file": "packs/blobfox_anim/hyper_om.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "ấm áp",
+            "ngủ",
+            "🤗"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_hyper_nghi",
+          "name": "Cáo nghĩ nhanh",
+          "file": "packs/blobfox_anim/hyper_nghi.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "suy nghĩ",
+            "lú",
+            "🤔"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_hyper_what",
+          "name": "Cáo ủa gì vậy",
+          "file": "packs/blobfox_anim/hyper_what.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "ủa",
+            "cái gì",
+            "😱"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_loading",
+          "name": "Cáo đang load não",
+          "file": "packs/blobfox_anim/loading.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "lú",
+            "chờ",
+            "không hiểu",
+            "🤔"
+          ]
+        },
+        {
+          "id": "bi_blobfox_anim_ree",
+          "name": "Cáo gào thét",
+          "file": "packs/blobfox_anim/ree.gif",
+          "mime": "image/gif",
+          "terms": [
+            "blobfox",
+            "tức",
+            "bực",
+            "deadline",
+            "😡"
+          ]
+        }
+      ]
+    }
+  ]
+}

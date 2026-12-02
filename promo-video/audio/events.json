@@ -1,0 +1,237 @@
+[
+  {
+    "t": 0.067,
+    "sfx": "audio/sfx/peel.wav",
+    "gain": -9
+  },
+  {
+    "t": 0.333,
+    "sfx": "audio/sfx/peel.wav",
+    "gain": -9
+  },
+  {
+    "t": 0.6,
+    "sfx": "audio/sfx/peel.wav",
+    "gain": -9
+  },
+  {
+    "t": 1.333,
+    "sfx": "audio/sfx/swap.wav",
+    "gain": -11
+  },
+  {
+    "t": 3.133,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 3.267,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 3.4,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 3.533,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 3.667,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 3.8,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 4.0,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 4.2,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 4.4,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 4.533,
+    "sfx": "audio/sfx/swap.wav",
+    "gain": -8
+  },
+  {
+    "t": 5.967,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -10
+  },
+  {
+    "t": 6.2,
+    "sfx": "audio/sfx/stick.wav",
+    "gain": -7
+  },
+  {
+    "t": 8.2,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 8.333,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 8.467,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 8.6,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 8.8,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 9.067,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 9.267,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 9.533,
+    "sfx": "audio/sfx/swap.wav",
+    "gain": -8
+  },
+  {
+    "t": 10.433,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -10
+  },
+  {
+    "t": 10.6,
+    "sfx": "audio/sfx/stick.wav",
+    "gain": -7
+  },
+  {
+    "t": 12.6,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -9
+  },
+  {
+    "t": 12.867,
+    "sfx": "audio/sfx/zip_import.wav",
+    "gain": -11
+  },
+  {
+    "t": 13.933,
+    "sfx": "audio/sfx/chime.wav",
+    "gain": -9
+  },
+  {
+    "t": 15.533,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -9
+  },
+  {
+    "t": 15.733,
+    "sfx": "audio/sfx/delete_pop.wav",
+    "gain": -8
+  },
+  {
+    "t": 17.0,
+    "sfx": "audio/sfx/swap.wav",
+    "gain": -10
+  },
+  {
+    "t": 17.667,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 17.867,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 18.067,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 18.267,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 18.467,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 18.667,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 18.867,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -12
+  },
+  {
+    "t": 19.533,
+    "sfx": "audio/sfx/key.wav",
+    "gain": -9
+  },
+  {
+    "t": 19.733,
+    "sfx": "audio/sfx/chime.wav",
+    "gain": -8
+  },
+  {
+    "t": 21.0,
+    "sfx": "audio/sfx/theme1.wav",
+    "gain": -9
+  },
+  {
+    "t": 21.5,
+    "sfx": "audio/sfx/theme2.wav",
+    "gain": -9
+  },
+  {
+    "t": 22.0,
+    "sfx": "audio/sfx/theme3.wav",
+    "gain": -9
+  },
+  {
+    "t": 22.5,
+    "sfx": "audio/sfx/theme4.wav",
+    "gain": -9
+  },
+  {
+    "t": 23.0,
+    "sfx": "audio/sfx/chime.wav",
+    "gain": -8
+  },
+  {
+    "t": 25.267,
+    "sfx": "audio/sfx/resolve.wav",
+    "gain": -6
+  }
+]

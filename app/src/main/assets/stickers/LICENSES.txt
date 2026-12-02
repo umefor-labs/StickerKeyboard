@@ -1,0 +1,29 @@
+GIẤY PHÉP & GHI CÔNG BỘ STICKER MẶC ĐỊNH — STICKER KEYBOARD
+
+Ứng dụng Sticker Keyboard đóng gói sẵn 22 bộ sticker/GIF/WebP mặc định (gồm 4 bộ từ các dự án mã nguồn mở có giấy phép cho phép sử dụng thương mại và 18 bộ nhân vật minh họa gốc do Sticker Keyboard thiết kế).
+
+1. Bộ Nhân Vật Minh Họa Gốc Việt Nam (Sticker Keyboard Original Artwork)
+   - Các bộ: Mèo Mochi Mập, Gấu Kem Ngọt Ngào, Vịt Bông Lầy Lội, Cún Corgi Công Sở, Thỏ Bông Nũng Nịu, Capybara Chill Phết, Chat Việt Sinh Động, Mèo Tai Cụp Làm Nũng, Cún Poodle Trà Sữa, Gấu Trúc Bánh Bao, Cáo Hồng Tai To, Hải Cẩu Mochi, Heo Hồng Mũm Mĩm, Sóc Nhỏ Má Phính, Rái Cá Ôm Tim, Cánh Cụt Bông Xù, Cặp Đôi Mèo & Cún, Thỏ Bông (Mặc định gốc)
+   - Bản quyền: Sticker Keyboard (Umefor Labs) — Tác phẩm gốc tạo riêng cho ứng dụng.
+
+2. Microsoft Fluent UI Emoji & Fluent UI Emoji Animated
+   - Các bộ: 3D Cảm Xúc, 3D Yêu Thương
+   - Nguồn: https://github.com/microsoft/fluentui-emoji
+            https://github.com/microsoft/fluentui-emoji-animated
+   - Bản quyền: Copyright (c) Microsoft Corporation.
+   - Giấy phép: MIT License (https://opensource.org/licenses/MIT)
+     Cho phép sử dụng, sao chép, chỉnh sửa, phân phối miễn phí kể cả mục đích thương mại, kèm thông báo bản quyền và giấy phép MIT này.
+
+3. Google Noto Emoji Animation
+   - Các bộ: Cảm Xúc Động
+   - Nguồn: https://googlefonts.github.io/noto-emoji-animation/
+   - Bản quyền: Google Fonts / Noto Emoji Contributors
+   - Giấy phép: Creative Commons Attribution 4.0 International (CC BY 4.0)
+     https://creativecommons.org/licenses/by/4.0/
+     Đã chuyển đổi kích thước sang định dạng GIF động để tối ưu tương thích bàn phím.
+
+4. Blobfox
+   - Các bộ: Blobfox Động
+   - Nguồn: https://github.com/adri326/blobfox
+   - Bản quyền: Copyright 2022 The Blobfox Team
+   - Giấy phép: Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)

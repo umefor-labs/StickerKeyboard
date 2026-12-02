@@ -1,0 +1,1372 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Sticker Keyboard v2 — Product Motion Film</title>
+<meta name="viewport" content="width=1920, height=1080">
+<link rel="stylesheet" href="./runtime/fonts.css">
+<style>
+:root {
+  --paper: #F2ECE1;
+  --forest: #19221F;
+  --ink-dark: #213930;
+  --ink-soft: #5A665E;
+  --accent-green: #366D52;
+  --accent-mint: #D3EBC6;
+  --font: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #000;
+}
+#main {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  font-family: var(--font);
+  background: var(--paper);
+  color: var(--ink-dark);
+}
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.cam { position: absolute; inset: 0; }
+
+.gif-sprite {
+  background-repeat: no-repeat;
+  background-position: 0px 0px;
+  flex-shrink: 0;
+}
+.diecut {
+  filter: drop-shadow(0 2px 0 #FFFFFF)
+          drop-shadow(0 -2px 0 #FFFFFF)
+          drop-shadow(2px 0 0 #FFFFFF)
+          drop-shadow(-2px 0 0 #FFFFFF)
+          drop-shadow(0 16px 26px rgba(33, 57, 48, 0.16));
+}
+
+/* ---------- ACT 1: HOOK (0..84) ---------- */
+#s1 {
+  background: radial-gradient(circle at 50% 44%, #FAF6EE 0%, #F2ECE1 60%, #E5DCCB 100%);
+}
+.hook-sticker {
+  position: absolute;
+  width: 256px;
+  height: 256px;
+}
+#hk-1 { left: 230px; top: 120px; }
+#hk-2 { left: 1420px; top: 140px; }
+#hk-3 { left: 832px; top: 716px; }
+
+.hook-line {
+  position: absolute;
+  left: 0;
+  top: 424px;
+  width: 1920px;
+  text-align: center;
+  font-size: 116px;
+  line-height: 136px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  white-space: pre;
+  color: var(--ink-dark);
+}
+#s1-sub {
+  position: absolute;
+  left: 0;
+  top: 586px;
+  width: 1920px;
+  text-align: center;
+  font-size: 46px;
+  line-height: 60px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  white-space: pre;
+}
+
+/* ---------- ACTS 2 & 3: PHONE & KEYBOARD STAGE (84..360) ---------- */
+#s23 {
+  background: radial-gradient(circle at 50% 35%, #23302B 0%, #141B18 68%, #0C110F 100%);
+  color: #F3F7ED;
+}
+#s3-title {
+  position: absolute;
+  left: 0;
+  top: 26px;
+  width: 1920px;
+  text-align: center;
+  font-size: 56px;
+  line-height: 68px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: #F3F7ED;
+  white-space: pre;
+  z-index: 20;
+}
+#phone-wrap {
+  position: absolute;
+  left: 430px;
+  top: 112px;
+  width: 1060px;
+  height: 1040px;
+}
+#phone-shell {
+  position: absolute;
+  inset: 0;
+  border-radius: 56px 56px 0 0;
+  background: #101614;
+  border: 6px solid #31423B;
+  box-shadow: 0 36px 90px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+#chat-area {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  height: 396px;
+  padding: 28px 38px 20px 38px;
+  background: linear-gradient(180deg, #17211E 0%, #121A17 100%);
+}
+.msg-peer {
+  display: inline-block;
+  max-width: 780px;
+  padding: 18px 28px;
+  border-radius: 26px 26px 26px 8px;
+  background: #273530;
+  color: #EDF3EC;
+  font-size: 44px;
+  line-height: 54px;
+  font-weight: 500;
+}
+.msg-me-row {
+  position: absolute;
+  right: 38px;
+  top: 114px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 18px;
+}
+.msg-sticker-sent {
+  width: 160px;
+  height: 160px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#gif-toast {
+  position: absolute;
+  left: 38px;
+  top: 236px;
+  padding: 8px 20px;
+  border-radius: 18px;
+  background: rgba(54, 109, 82, 0.34);
+  border: 1.5px solid #66BA8C;
+  color: #D3EBC6;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+}
+#compose-bar {
+  position: absolute;
+  left: 34px;
+  right: 34px;
+  top: 302px;
+  height: 78px;
+  border-radius: 39px;
+  background: #222E2A;
+  border: 2px solid #384C44;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+}
+.compose-text {
+  position: absolute;
+  left: 28px;
+  top: 14px;
+  height: 50px;
+  font-size: 44px;
+  line-height: 50px;
+  font-weight: 500;
+  color: #F3F7ED;
+  white-space: pre;
+}
+#compose-caret {
+  position: absolute;
+  top: 15px;
+  left: 28px;
+  width: 4px;
+  height: 48px;
+  border-radius: 2px;
+  background: #7AD69E;
+}
+
+#ime-body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 396px;
+  bottom: 0;
+  background: #19221F;
+  border-top: 2px solid #2A3833;
+}
+#header-slot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 118px;
+  background: #19221F;
+  border-bottom: 2px solid #23302B;
+  overflow: hidden;
+}
+#toolbar-row {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 28px;
+}
+.tb-chip {
+  height: 70px;
+  padding: 0 28px;
+  border-radius: 22px;
+  background: #28332E;
+  color: #F3F7ED;
+  font-size: 36px;
+  line-height: 70px;
+  font-weight: 600;
+}
+.tb-chip.accent {
+  background: #366D52;
+  color: #FFFFFF;
+}
+.sug-strip {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 24px;
+}
+.sug-back {
+  width: 68px;
+  height: 92px;
+  border-radius: 20px;
+  background: #28332E;
+  color: #F3F7ED;
+  font-size: 46px;
+  line-height: 88px;
+  text-align: center;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.sug-tile {
+  flex: 1;
+  height: 98px;
+  border-radius: 22px;
+  background: #24302B;
+  border: 2px solid #33433D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.sug-tile.hot {
+  background: #2E463B;
+  border-color: #66BA8C;
+}
+.sug-tile img { width: 84px; height: 84px; object-fit: contain; }
+.gif-badge-mini {
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #366D52;
+  color: #FFFFFF;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+#keypad {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 132px;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.krow { display: flex; gap: 11px; height: 90px; justify-content: center; }
+.key {
+  flex: 1;
+  border-radius: 16px;
+  background: #33403A;
+  border-bottom: 3px solid #101714;
+  color: #F3F7ED;
+  font-size: 42px;
+  line-height: 88px;
+  text-align: center;
+  font-weight: 500;
+}
+.key.fn { background: #28332E; flex: 1.45; font-size: 34px; }
+.key.space { flex: 4.5; font-size: 34px; color: #B8C9B8; }
+.key.enter { flex: 1.75; background: #366D52; color: #FFFFFF; }
+
+.cursor-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  z-index: 40;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.35));
+}
+
+/* ---------- ACT 4: ZIP IMPORT + ADD / DELETE PACKS (360..510) ---------- */
+#s4 {
+  background: radial-gradient(circle at 50% 45%, #FAF6EE 0%, #F2ECE1 65%, #E3DAC9 100%);
+  color: var(--ink-dark);
+}
+#lib-panel {
+  position: absolute;
+  left: 360px;
+  top: 90px;
+  width: 1200px;
+  height: 900px;
+  border-radius: 42px;
+  background: #FAF7F1;
+  border: 3px solid #D8CFC0;
+  box-shadow: 0 32px 76px rgba(33, 57, 48, 0.14);
+  overflow: hidden;
+}
+#lib-header {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  top: 38px;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#lib-title {
+  font-size: 52px;
+  line-height: 62px;
+  font-weight: 650;
+  color: #213930;
+}
+#lib-actions {
+  display: flex;
+  gap: 18px;
+}
+.lib-btn {
+  height: 74px;
+  padding: 0 32px;
+  border-radius: 22px;
+  font-size: 34px;
+  line-height: 74px;
+  font-weight: 600;
+}
+#btn-zip {
+  background: #D3EBC6;
+  color: #213930;
+  border: 2px solid #A9CE9B;
+}
+#btn-add-pack {
+  background: #ECE4D6;
+  color: #213930;
+  border: 2px solid #D5CBBA;
+}
+#zip-card {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  top: 146px;
+  height: 158px;
+  border-radius: 28px;
+  background: #F2ECE1;
+  border: 2px solid #D0C6B4;
+  padding: 24px 32px;
+}
+#zip-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+#zip-name {
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 600;
+  color: #213930;
+}
+#zip-state {
+  font-size: 32px;
+  line-height: 44px;
+  font-weight: 600;
+  color: #366D52;
+}
+#zip-bar-bg {
+  width: 100%;
+  height: 22px;
+  border-radius: 11px;
+  background: #DFD6C5;
+  overflow: hidden;
+}
+#zip-bar-fill {
+  width: 100%;
+  height: 100%;
+  background: #366D52;
+  transform-origin: 0% 50%;
+}
+#lib-status {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  top: 326px;
+  height: 62px;
+  border-radius: 20px;
+  background: #D3EBC6;
+  color: #213930;
+  font-size: 32px;
+  line-height: 62px;
+  font-weight: 600;
+  padding: 0 26px;
+}
+#lib-del-status {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  top: 326px;
+  height: 62px;
+  border-radius: 20px;
+  background: #EFE7D8;
+  border: 2px solid #CFC4B0;
+  color: #213930;
+  font-size: 32px;
+  line-height: 58px;
+  font-weight: 600;
+  padding: 0 26px;
+}
+.pack-row {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  height: 130px;
+  border-radius: 26px;
+  background: #FFFFFF;
+  border: 2px solid #E2D9C9;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#pack-row-1 { top: 416px; }
+#pack-row-2 { top: 564px; }
+#pack-row-3 { top: 712px; }
+.pack-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.pack-info-title {
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 600;
+  color: #213930;
+}
+.pack-info-sub {
+  font-size: 28px;
+  line-height: 36px;
+  color: #5A665E;
+}
+.pack-btns {
+  display: flex;
+  gap: 12px;
+}
+.p-btn {
+  height: 60px;
+  padding: 0 22px;
+  border-radius: 18px;
+  background: #F2ECE1;
+  color: #213930;
+  font-size: 28px;
+  line-height: 60px;
+  font-weight: 600;
+}
+.p-btn.sage { background: #D3EBC6; }
+.p-btn.del { background: #F7E1DF; color: #7C2823; border: 1.5px solid #E5B4B0; }
+
+/* ---------- ACT 5: EDIT STICKER KEYWORDS (510..630) ---------- */
+#s5 {
+  background: radial-gradient(circle at 50% 45%, #23302B 0%, #19221F 65%, #111815 100%);
+}
+#tag-dialog {
+  position: absolute;
+  left: 400px;
+  top: 130px;
+  width: 1120px;
+  height: 820px;
+  border-radius: 42px;
+  background: #FAF7F1;
+  border: 3px solid #D5CBBA;
+  box-shadow: 0 40px 96px rgba(0, 0, 0, 0.45);
+  padding: 46px 52px;
+}
+#td-head {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-bottom: 36px;
+}
+#td-preview-box {
+  width: 210px;
+  height: 210px;
+  border-radius: 34px;
+  background: #EFE8DA;
+  border: 2px solid #D5CBBA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+#td-gif-tag {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 10px;
+  background: #366D52;
+  color: #FFFFFF;
+  font-size: 22px;
+  line-height: 26px;
+  font-weight: 700;
+}
+#td-title {
+  font-size: 52px;
+  line-height: 64px;
+  font-weight: 650;
+  color: #213930;
+}
+#td-subtitle {
+  margin-top: 8px;
+  font-size: 34px;
+  line-height: 44px;
+  color: #5A665E;
+}
+#td-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+.tag-chip {
+  height: 62px;
+  padding: 0 24px;
+  border-radius: 20px;
+  background: #EAE2D3;
+  color: #213930;
+  font-size: 32px;
+  line-height: 62px;
+  font-weight: 550;
+}
+.tag-chip.new-saved {
+  background: #366D52;
+  color: #FFFFFF;
+}
+#td-input-label {
+  font-size: 30px;
+  line-height: 40px;
+  color: #5A665E;
+  margin-bottom: 14px;
+}
+#td-input-box {
+  position: relative;
+  width: 100%;
+  height: 92px;
+  border-radius: 24px;
+  background: #FFFFFF;
+  border: 3px solid #366D52;
+}
+#td-type {
+  position: absolute;
+  left: 28px;
+  top: 20px;
+  height: 52px;
+  font-size: 42px;
+  line-height: 52px;
+  font-weight: 550;
+  color: #213930;
+  white-space: pre;
+}
+#td-caret {
+  position: absolute;
+  left: 28px;
+  top: 22px;
+  width: 4px;
+  height: 48px;
+  background: #366D52;
+  border-radius: 2px;
+}
+#td-save-row {
+  position: absolute;
+  right: 52px;
+  bottom: 44px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+#td-saved-note {
+  font-size: 32px;
+  line-height: 44px;
+  font-weight: 600;
+  color: #366D52;
+}
+#btn-td-save {
+  width: 196px;
+  height: 82px;
+  border-radius: 24px;
+  background: #366D52;
+  color: #FFFFFF;
+  font-size: 38px;
+  line-height: 82px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ---------- ACT 6A: 4 REAL THEMES (630..690) ---------- */
+#s6a { background: #19221F; }
+.theme-stage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.theme-board {
+  width: 1400px;
+  padding: 38px;
+  border-radius: 44px;
+  box-shadow: 0 36px 90px rgba(0, 0, 0, 0.28);
+}
+.tb-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; padding: 0 10px; }
+.tb-name { font-size: 56px; line-height: 68px; font-weight: 600; letter-spacing: -0.025em; }
+.tb-badge { font-size: 38px; line-height: 58px; font-weight: 600; padding: 6px 28px; border-radius: 28px; }
+.tb-keys { display: flex; flex-direction: column; gap: 18px; }
+.tb-r { display: flex; gap: 14px; height: 114px; }
+.tb-k { flex: 1; border-radius: 20px; font-size: 46px; line-height: 114px; text-align: center; font-weight: 500; }
+
+/* ---------- ACT 6B: 30 BUILT-IN + 200 ZIP PACKS (690..756) ---------- */
+#s6b {
+  background: radial-gradient(circle at 50% 50%, #FAF6EE 0%, #F2ECE1 66%, #E3DAC9 100%);
+  color: var(--ink-dark);
+}
+.pack-band {
+  position: absolute;
+  left: -140px;
+  width: 2400px;
+  height: 210px;
+  display: flex;
+  gap: 44px;
+  align-items: center;
+}
+#band-top { top: 64px; }
+#band-bot { top: 806px; }
+.band-item {
+  width: 190px;
+  height: 190px;
+  border-radius: 36px;
+  background: rgba(255, 253, 248, 0.94);
+  border: 2px solid #DED5C4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 14px 30px rgba(33, 57, 48, 0.08);
+}
+.band-item img { width: 152px; height: 152px; object-fit: contain; }
+#dual-stat-wrap {
+  position: absolute;
+  left: 0;
+  top: 322px;
+  width: 1920px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#dual-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 88px;
+}
+.stat-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 460px;
+}
+.stat-num {
+  font-size: 196px;
+  line-height: 210px;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+.stat-lbl {
+  margin-top: 8px;
+  font-size: 46px;
+  line-height: 58px;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+#plus-sign {
+  font-size: 132px;
+  line-height: 160px;
+  font-weight: 600;
+  color: #6B947E;
+  align-self: center;
+  margin-bottom: 42px;
+}
+#dual-foot {
+  margin-top: 34px;
+  font-size: 42px;
+  line-height: 54px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  white-space: pre;
+}
+
+/* ---------- ACT 7: CTA (756..840) ---------- */
+#s7 {
+  background: radial-gradient(circle at 50% 45%, #243730 0%, #19221F 60%, #111815 100%);
+  color: #F3F7ED;
+}
+#cta-box {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#cta-icon {
+  width: 224px;
+  height: 224px;
+  border-radius: 52px;
+  overflow: hidden;
+  box-shadow: 0 26px 64px rgba(0, 0, 0, 0.45);
+  margin-bottom: 42px;
+}
+#cta-title {
+  font-size: 112px;
+  line-height: 126px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  color: #F3F7ED;
+  white-space: pre;
+}
+#cta-sub {
+  margin-top: 22px;
+  font-size: 46px;
+  line-height: 58px;
+  font-weight: 450;
+  color: #B8C9B8;
+  white-space: pre;
+}
+</style>
+</head>
+<body>
+<div id="main">
+
+  <!-- ACT 1: HOOK (0..84) -->
+  <section id="s1" class="scene">
+    <div id="cam1" class="cam">
+      <div id="hk-1" class="hook-sticker gif-sprite diecut" data-frames="8" data-size="256" data-offset="0" style="background-image:url('./assets/sprites/mochi_xin_chao_strip.png');background-size:2048px 256px;"></div>
+      <div id="hk-2" class="hook-sticker gif-sprite diecut" data-frames="8" data-size="256" data-offset="2" style="background-image:url('./assets/sprites/capybara_chill_strip.png');background-size:2048px 256px;"></div>
+      <div id="hk-3" class="hook-sticker gif-sprite diecut" data-frames="8" data-size="256" data-offset="4" style="background-image:url('./assets/sprites/duck_cuoi_strip.png');background-size:2048px 256px;"></div>
+      <div id="h1a" class="hook-line">Gõ tiếng Việt.</div>
+      <div id="h1b" class="hook-line">Bật ngay <span style="color:var(--accent-green)">sticker &amp; GIF.</span></div>
+      <div id="s1-sub">Hỗ trợ PNG, GIF và WebP động</div>
+    </div>
+  </section>
+
+  <!-- ACTS 2 & 3: PHONE UI WITH ANIMATED GIF SEND (84..360) -->
+  <section id="s23" class="scene">
+    <div id="s3-title">Hiểu đúng ngữ cảnh Việt.</div>
+    <div id="cam23" class="cam">
+      <div id="phone-wrap" data-ui="captured">
+        <div id="phone-shell">
+          <div id="chat-area">
+            <div class="msg-peer">Hôm nay đi làm ổn không?</div>
+            <div class="msg-me-row">
+              <div id="sent-1" class="msg-sticker-sent">
+                <div class="gif-sprite diecut" data-frames="8" data-size="140" data-offset="0" style="width:140px;height:140px;background-image:url('./assets/sprites/mochi_om_tim_strip.png');background-size:1120px 140px;"></div>
+              </div>
+              <div id="sent-2" class="msg-sticker-sent">
+                <div class="gif-sprite diecut" data-frames="8" data-size="140" data-offset="3" style="width:140px;height:140px;background-image:url('./assets/sprites/bunny_doi_strip.png');background-size:1120px 140px;"></div>
+              </div>
+            </div>
+            <div id="gif-toast">Đã nhận GIF · Mèo ôm tim</div>
+            <div id="compose-bar">
+              <div id="type-1" class="compose-text">iu anh nhìu lắm</div>
+              <div id="type-2" class="compose-text">khum chịu đâu</div>
+              <div id="compose-caret"></div>
+            </div>
+          </div>
+
+          <div id="ime-body">
+            <div id="header-slot">
+              <div id="toolbar-row">
+                <div class="tb-chip accent">Chủ đề</div>
+                <div class="tb-chip">Bảng tạm</div>
+                <div class="tb-chip">Biểu cảm</div>
+                <div class="tb-chip">Thư viện</div>
+              </div>
+              <div id="sug-1" class="sug-strip">
+                <div class="sug-back">‹</div>
+                <div id="sug1-hit" class="sug-tile hot">
+                  <div class="gif-sprite" data-frames="8" data-size="82" data-offset="0" style="width:82px;height:82px;background-image:url('./assets/sprites/mochi_om_tim_strip.png');background-size:656px 82px;"></div>
+                  <span class="gif-badge-mini">GIF</span>
+                </div>
+                <div class="sug-tile">
+                  <div class="gif-sprite" data-frames="8" data-size="82" data-offset="2" style="width:82px;height:82px;background-image:url('./assets/sprites/bear_om_chat_strip.png');background-size:656px 82px;"></div>
+                </div>
+                <div class="sug-tile"><img src="./assets/stickers/bear_thom_ma.png" alt=""></div>
+                <div class="sug-tile"><img src="./assets/stickers/mochi_tang_hoa.png" alt=""></div>
+                <div class="sug-tile">
+                  <div class="gif-sprite" data-frames="10" data-size="82" data-offset="0" style="width:82px;height:82px;background-image:url('./assets/sprites/heart_3d_strip.png');background-size:820px 82px;"></div>
+                </div>
+              </div>
+              <div id="sug-2" class="sug-strip">
+                <div class="sug-back">‹</div>
+                <div id="sug2-hit" class="sug-tile hot">
+                  <div class="gif-sprite" data-frames="8" data-size="82" data-offset="0" style="width:82px;height:82px;background-image:url('./assets/sprites/bunny_doi_strip.png');background-size:656px 82px;"></div>
+                  <span class="gif-badge-mini">GIF</span>
+                </div>
+                <div class="sug-tile"><img src="./assets/stickers/mochi_doi.png" alt=""></div>
+                <div class="sug-tile"><img src="./assets/stickers/pig_doi.png" alt=""></div>
+                <div class="sug-tile"><img src="./assets/stickers/lop_biu_moi.png" alt=""></div>
+                <div class="sug-tile"><img src="./assets/stickers/lop_an_va.png" alt=""></div>
+              </div>
+            </div>
+
+            <div id="keypad">
+              <div class="krow">
+                <div class="key" id="k-q">q</div><div class="key" id="k-w">w</div><div class="key" id="k-e">e</div>
+                <div class="key" id="k-r">r</div><div class="key" id="k-t">t</div><div class="key" id="k-y">y</div>
+                <div class="key" id="k-u">u</div><div class="key" id="k-i">i</div><div class="key" id="k-o">o</div>
+                <div class="key" id="k-p">p</div>
+              </div>
+              <div class="krow" style="padding:0 26px">
+                <div class="key" id="k-a">a</div><div class="key" id="k-s">s</div><div class="key" id="k-d">d</div>
+                <div class="key" id="k-f">f</div><div class="key" id="k-g">g</div><div class="key" id="k-h">h</div>
+                <div class="key" id="k-j">j</div><div class="key" id="k-k">k</div><div class="key" id="k-l">l</div>
+              </div>
+              <div class="krow">
+                <div class="key fn">⇧</div>
+                <div class="key" id="k-z">z</div><div class="key" id="k-x">x</div><div class="key" id="k-c">c</div>
+                <div class="key" id="k-v">v</div><div class="key" id="k-b">b</div><div class="key" id="k-n">n</div>
+                <div class="key" id="k-m">m</div>
+                <div class="key fn">⌫</div>
+              </div>
+              <div class="krow">
+                <div class="key fn">?123</div>
+                <div class="key fn">,</div>
+                <div class="key space" id="k-sp">Telex · Tiếng Việt</div>
+                <div class="key fn">.</div>
+                <div class="key enter">Gửi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg id="cursor23" class="cursor-svg" width="46" height="64" viewBox="0 0 32 46">
+        <path d="M0 0 L0 38 L10 29 L17 45 L25 41 L18 26 L31 26 Z" fill="#FFFFFF" stroke="#101714" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ACT 4: ZIP IMPORT + ADD / DELETE PACKS (360..510) -->
+  <section id="s4" class="scene">
+    <div id="cam4" class="cam">
+      <div id="lib-panel" data-ui="captured">
+        <div id="lib-header">
+          <div id="lib-title">Thư viện sticker</div>
+          <div id="lib-actions">
+            <div id="btn-zip" class="lib-btn">Nhập tệp ZIP</div>
+            <div id="btn-add-pack" class="lib-btn">Thêm bộ</div>
+          </div>
+        </div>
+
+        <div id="zip-card">
+          <div id="zip-row-top">
+            <div id="zip-name">Sticker-Packs-200.zip</div>
+            <div id="zip-state">Đang giải nén 200 bộ…</div>
+            <div id="zip-state-done" style="font-size:32px;line-height:44px;font-weight:600;color:#366D52;">Hoàn tất · 200 bộ</div>
+          </div>
+          <div id="zip-bar-bg"><div id="zip-bar-fill"></div></div>
+        </div>
+
+        <div id="lib-init-note" style="position:absolute;left:48px;right:48px;top:156px;padding:24px 30px;border-radius:26px;background:#F2ECE1;border:2px solid #DDD4C3;font-size:34px;line-height:46px;color:#213930;font-weight:550;">Sẵn sàng 30 bộ mặc định cài sẵn · Chọn Nhập tệp ZIP để thêm bộ ngoài</div>
+
+        <div id="lib-status">Đã thêm 200 bộ sticker từ tệp ZIP</div>
+        <div id="lib-del-status">Đã xóa bộ “Vịt Bông Lầy Lội” · Giữ ảnh dùng chung</div>
+
+        <div id="pack-row-1" class="pack-row">
+          <div class="pack-left">
+            <div class="gif-sprite" data-frames="8" data-size="92" data-offset="0" style="width:92px;height:92px;background-image:url('./assets/sprites/mochi_xin_chao_strip.png');background-size:736px 92px;"></div>
+            <div>
+              <div class="pack-info-title">Mèo Mochi Mập</div>
+              <div class="pack-info-sub">16 GIF động</div>
+            </div>
+          </div>
+          <div class="pack-btns">
+            <div class="p-btn">Đổi tên</div>
+            <div class="p-btn sage">Gắn từ khóa</div>
+            <div class="p-btn del">Xóa bộ</div>
+          </div>
+        </div>
+
+        <div id="pack-row-2" class="pack-row">
+          <div class="pack-left">
+            <div class="gif-sprite" data-frames="8" data-size="92" data-offset="2" style="width:92px;height:92px;background-image:url('./assets/sprites/corgi_deadline_strip.png');background-size:736px 92px;"></div>
+            <div>
+              <div class="pack-info-title">Cún Corgi Công Sở</div>
+              <div class="pack-info-sub">16 GIF động</div>
+            </div>
+          </div>
+          <div class="pack-btns">
+            <div class="p-btn">Đổi tên</div>
+            <div class="p-btn sage">Gắn từ khóa</div>
+            <div class="p-btn del">Xóa bộ</div>
+          </div>
+        </div>
+
+        <div id="pack-row-3" class="pack-row">
+          <div class="pack-left">
+            <div class="gif-sprite" data-frames="8" data-size="92" data-offset="4" style="width:92px;height:92px;background-image:url('./assets/sprites/duck_cuoi_strip.png');background-size:736px 92px;"></div>
+            <div>
+              <div class="pack-info-title">Vịt Bông Lầy Lội</div>
+              <div class="pack-info-sub">16 GIF động</div>
+            </div>
+          </div>
+          <div class="pack-btns">
+            <div class="p-btn">Đổi tên</div>
+            <div class="p-btn sage">Gắn từ khóa</div>
+            <div id="btn-del-3" class="p-btn del">Xóa bộ</div>
+          </div>
+        </div>
+      </div>
+
+      <svg id="cursor4" class="cursor-svg" width="46" height="64" viewBox="0 0 32 46">
+        <path d="M0 0 L0 38 L10 29 L17 45 L25 41 L18 26 L31 26 Z" fill="#101714" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ACT 5: EDIT STICKER KEYWORDS (510..630) -->
+  <section id="s5" class="scene">
+    <div id="cam5" class="cam">
+      <div id="tag-dialog" data-ui="captured">
+        <div id="td-head">
+          <div id="td-preview-box">
+            <div class="gif-sprite diecut" data-frames="8" data-size="168" data-offset="0" style="width:168px;height:168px;background-image:url('./assets/sprites/mochi_om_tim_strip.png');background-size:1344px 168px;"></div>
+            <span id="td-gif-tag">GIF</span>
+          </div>
+          <div>
+            <div id="td-title">Chỉnh sửa từ khóa sticker</div>
+            <div id="td-subtitle">Mèo ôm tim · Bộ Mèo Mochi Mập</div>
+          </div>
+        </div>
+
+        <div id="td-chips">
+          <div class="tag-chip">mèo mochi</div>
+          <div class="tag-chip">yêu</div>
+          <div class="tag-chip">thả tim</div>
+          <div class="tag-chip">thương</div>
+          <div id="chip-new-1" class="tag-chip new-saved">iu quá</div>
+          <div id="chip-new-2" class="tag-chip new-saved">cưng xỉu</div>
+        </div>
+
+        <div id="td-input-label">Từ khóa hoặc emoji, cách nhau bằng dấu phẩy</div>
+        <div id="td-input-box">
+          <div id="td-type">iu quá, cưng xỉu</div>
+          <div id="td-caret"></div>
+        </div>
+
+        <div id="td-save-row">
+          <div id="td-saved-note">Đã lưu từ khóa mới</div>
+          <div id="btn-td-save">Lưu</div>
+        </div>
+      </div>
+
+      <svg id="cursor5" class="cursor-svg" width="46" height="64" viewBox="0 0 32 46">
+        <path d="M0 0 L0 38 L10 29 L17 45 L25 41 L18 26 L31 26 Z" fill="#101714" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ACT 6A: 4 REAL THEMES (630..690) -->
+  <section id="s6a" class="scene">
+    <div id="th-1" class="theme-stage" style="background:#111815" data-ui="captured">
+      <div class="theme-board" style="background:#19221F;color:#F3F7ED;border:2px solid #2C3D36">
+        <div class="tb-head"><div class="tb-name">Rừng Đêm</div><div class="tb-badge" style="background:#366D52;color:#FFFFFF">Telex</div></div>
+        <div class="tb-keys">
+          <div class="tb-r"><div class="tb-k" style="background:#33403A">q</div><div class="tb-k" style="background:#33403A">w</div><div class="tb-k" style="background:#33403A">e</div><div class="tb-k" style="background:#33403A">r</div><div class="tb-k" style="background:#33403A">t</div><div class="tb-k" style="background:#33403A">y</div><div class="tb-k" style="background:#33403A">u</div><div class="tb-k" style="background:#33403A">i</div><div class="tb-k" style="background:#33403A">o</div><div class="tb-k" style="background:#33403A">p</div></div>
+          <div class="tb-r" style="padding:0 40px"><div class="tb-k" style="background:#33403A">a</div><div class="tb-k" style="background:#33403A">s</div><div class="tb-k" style="background:#33403A">d</div><div class="tb-k" style="background:#33403A">f</div><div class="tb-k" style="background:#33403A">g</div><div class="tb-k" style="background:#33403A">h</div><div class="tb-k" style="background:#33403A">j</div><div class="tb-k" style="background:#33403A">k</div><div class="tb-k" style="background:#33403A">l</div></div>
+          <div class="tb-r"><div class="tb-k" style="background:#28332E;flex:1.5">?123</div><div class="tb-k" style="background:#33403A;flex:5">Tiếng Việt</div><div class="tb-k" style="background:#366D52;color:#FFFFFF;flex:1.8">Gửi</div></div>
+        </div>
+      </div>
+    </div>
+    <div id="th-2" class="theme-stage" style="background:#E6DEC9" data-ui="captured">
+      <div class="theme-board" style="background:#F2ECE1;color:#222925;border:2px solid #D5CBBA">
+        <div class="tb-head"><div class="tb-name">Giấy Kem</div><div class="tb-badge" style="background:#36574B;color:#FFFFFF">Telex</div></div>
+        <div class="tb-keys">
+          <div class="tb-r"><div class="tb-k" style="background:#FFFDF8">q</div><div class="tb-k" style="background:#FFFDF8">w</div><div class="tb-k" style="background:#FFFDF8">e</div><div class="tb-k" style="background:#FFFDF8">r</div><div class="tb-k" style="background:#FFFDF8">t</div><div class="tb-k" style="background:#FFFDF8">y</div><div class="tb-k" style="background:#FFFDF8">u</div><div class="tb-k" style="background:#FFFDF8">i</div><div class="tb-k" style="background:#FFFDF8">o</div><div class="tb-k" style="background:#FFFDF8">p</div></div>
+          <div class="tb-r" style="padding:0 40px"><div class="tb-k" style="background:#FFFDF8">a</div><div class="tb-k" style="background:#FFFDF8">s</div><div class="tb-k" style="background:#FFFDF8">d</div><div class="tb-k" style="background:#FFFDF8">f</div><div class="tb-k" style="background:#FFFDF8">g</div><div class="tb-k" style="background:#FFFDF8">h</div><div class="tb-k" style="background:#FFFDF8">j</div><div class="tb-k" style="background:#FFFDF8">k</div><div class="tb-k" style="background:#FFFDF8">l</div></div>
+          <div class="tb-r"><div class="tb-k" style="background:#E3DACB;flex:1.5">?123</div><div class="tb-k" style="background:#FFFDF8;flex:5">Tiếng Việt</div><div class="tb-k" style="background:#36574B;color:#FFFFFF;flex:1.8">Gửi</div></div>
+        </div>
+      </div>
+    </div>
+    <div id="th-3" class="theme-stage" style="background:#F7DCE5" data-ui="captured">
+      <div class="theme-board" style="background:#FCEEF2;color:#3D222D;border:2px solid #E8C4D0">
+        <div class="tb-head"><div class="tb-name">Anh Đào</div><div class="tb-badge" style="background:#C23668;color:#FFFFFF">Telex</div></div>
+        <div class="tb-keys">
+          <div class="tb-r"><div class="tb-k" style="background:#FFFFFF">q</div><div class="tb-k" style="background:#FFFFFF">w</div><div class="tb-k" style="background:#FFFFFF">e</div><div class="tb-k" style="background:#FFFFFF">r</div><div class="tb-k" style="background:#FFFFFF">t</div><div class="tb-k" style="background:#FFFFFF">y</div><div class="tb-k" style="background:#FFFFFF">u</div><div class="tb-k" style="background:#FFFFFF">i</div><div class="tb-k" style="background:#FFFFFF">o</div><div class="tb-k" style="background:#FFFFFF">p</div></div>
+          <div class="tb-r" style="padding:0 40px"><div class="tb-k" style="background:#FFFFFF">a</div><div class="tb-k" style="background:#FFFFFF">s</div><div class="tb-k" style="background:#FFFFFF">d</div><div class="tb-k" style="background:#FFFFFF">f</div><div class="tb-k" style="background:#FFFFFF">g</div><div class="tb-k" style="background:#FFFFFF">h</div><div class="tb-k" style="background:#FFFFFF">j</div><div class="tb-k" style="background:#FFFFFF">k</div><div class="tb-k" style="background:#FFFFFF">l</div></div>
+          <div class="tb-r"><div class="tb-k" style="background:#F5DCE4;flex:1.5">?123</div><div class="tb-k" style="background:#FFFFFF;flex:5">Tiếng Việt</div><div class="tb-k" style="background:#C23668;color:#FFFFFF;flex:1.8">Gửi</div></div>
+        </div>
+      </div>
+    </div>
+    <div id="th-4" class="theme-stage" style="background:#0A131E" data-ui="captured">
+      <div class="theme-board" style="background:#0F1B2B;color:#EAF4FF;border:2px solid #243C58">
+        <div class="tb-head"><div class="tb-name">Biển Đêm</div><div class="tb-badge" style="background:#38BDF8;color:#092130">Telex</div></div>
+        <div class="tb-keys">
+          <div class="tb-r"><div class="tb-k" style="background:#1E324A">q</div><div class="tb-k" style="background:#1E324A">w</div><div class="tb-k" style="background:#1E324A">e</div><div class="tb-k" style="background:#1E324A">r</div><div class="tb-k" style="background:#1E324A">t</div><div class="tb-k" style="background:#1E324A">y</div><div class="tb-k" style="background:#1E324A">u</div><div class="tb-k" style="background:#1E324A">i</div><div class="tb-k" style="background:#1E324A">o</div><div class="tb-k" style="background:#1E324A">p</div></div>
+          <div class="tb-r" style="padding:0 40px"><div class="tb-k" style="background:#1E324A">a</div><div class="tb-k" style="background:#1E324A">s</div><div class="tb-k" style="background:#1E324A">d</div><div class="tb-k" style="background:#1E324A">f</div><div class="tb-k" style="background:#1E324A">g</div><div class="tb-k" style="background:#1E324A">h</div><div class="tb-k" style="background:#1E324A">j</div><div class="tb-k" style="background:#1E324A">k</div><div class="tb-k" style="background:#1E324A">l</div></div>
+          <div class="tb-r"><div class="tb-k" style="background:#17273C;flex:1.5">?123</div><div class="tb-k" style="background:#1E324A;flex:5">Tiếng Việt</div><div class="tb-k" style="background:#38BDF8;color:#092130;flex:1.8">Gửi</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT 6B: 30 BUILT-IN PACKS + 200 EXTERNAL ZIP PACKS (690..756) -->
+  <section id="s6b" class="scene">
+    <div id="cam6b" class="cam">
+      <div id="band-top" class="pack-band">
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="0" style="width:146px;height:146px;background-image:url('./assets/sprites/corgi_deadline_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="1" style="width:146px;height:146px;background-image:url('./assets/sprites/panda_them_an_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="2" style="width:146px;height:146px;background-image:url('./assets/sprites/vn_okela_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="3" style="width:146px;height:146px;background-image:url('./assets/sprites/otter_dap_chan_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="4" style="width:146px;height:146px;background-image:url('./assets/sprites/penguin_balo_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="5" style="width:146px;height:146px;background-image:url('./assets/sprites/mochi_xin_chao_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="6" style="width:146px;height:146px;background-image:url('./assets/sprites/capybara_chill_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="7" style="width:146px;height:146px;background-image:url('./assets/sprites/duck_cuoi_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><img src="./assets/stickers/poodle_cam_on.png" alt=""></div>
+      </div>
+
+      <div id="dual-stat-wrap">
+        <div id="dual-row">
+          <div class="stat-col">
+            <div id="num-builtin" class="stat-num" style="color:var(--accent-green)">1</div>
+            <div class="stat-lbl">bộ mặc định cài sẵn</div>
+          </div>
+          <div id="plus-sign">+</div>
+          <div class="stat-col">
+            <div id="num-ext" class="stat-num" style="color:var(--ink-dark)">10</div>
+            <div class="stat-lbl">bộ thêm ngoài qua ZIP</div>
+          </div>
+        </div>
+        <div id="dual-foot">PNG · GIF · WebP động · Chạy 100% offline</div>
+      </div>
+
+      <div id="band-bot" class="pack-band">
+        <div class="band-item"><div class="gif-sprite" data-frames="2" data-size="146" data-offset="0" style="width:146px;height:146px;background-image:url('./assets/sprites/blobfox_quai_strip.png');background-size:292px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="1" style="width:146px;height:146px;background-image:url('./assets/sprites/bear_om_chat_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="8" data-size="146" data-offset="2" style="width:146px;height:146px;background-image:url('./assets/sprites/bunny_doi_strip.png');background-size:1168px 146px;"></div></div>
+        <div class="band-item"><div class="gif-sprite" data-frames="10" data-size="146" data-offset="3" style="width:146px;height:146px;background-image:url('./assets/sprites/heart_3d_strip.png');background-size:1460px 146px;"></div></div>
+        <div class="band-item"><img src="./assets/stickers/fox_ngai.png" alt=""></div>
+        <div class="band-item"><img src="./assets/stickers/seal_chill.png" alt=""></div>
+        <div class="band-item"><img src="./assets/stickers/squirrel_hong.png" alt=""></div>
+        <div class="band-item"><img src="./assets/stickers/duo_cong.png" alt=""></div>
+        <div class="band-item"><img src="./assets/stickers/vn_cam_on.png" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT 7: CTA (756..840) -->
+  <section id="s7" class="scene">
+    <div id="cta-box">
+      <div id="cta-icon">
+        <svg viewBox="0 0 108 108" width="224" height="224">
+          <path fill="#36574B" d="M0,0h108v108h-108z"/>
+          <path fill="#D3EBC6" d="M26,39a13,13 0,0 1,13 -13h30a13,13 0,0 1,13 13v16L55,82h-16a13,13 0,0 1,-13 -13z"/>
+          <path fill="#A9CE9B" d="M55,82v-14a13,13 0,0 1,13 -13h14z"/>
+          <path fill="#213930" d="M43,49a3,3 0,1 0,0 -6a3,3 0,1 0,0 6M63,49a3,3 0,1 0,0 -6a3,3 0,1 0,0 6M44,56h15c-1,5 -4,8 -8,8s-7,-3 -7,-8z"/>
+        </svg>
+      </div>
+      <div id="cta-title">Sticker Keyboard</div>
+      <div id="cta-sub">Bàn phím sticker &amp; GIF tiếng Việt</div>
+    </div>
+  </section>
+
+</div>
+
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const M = window.__M = Motion.film({ fps: 30, duration: 28, width: 1920, height: 1080, clock: 'smooth' });
+
+/* Deterministic sprite-sheet frame stepper synced to film clock (10 fps = 100ms GIF cadence) */
+const spriteEls = [...document.querySelectorAll('.gif-sprite')].map((el) => ({
+  el,
+  frames: parseInt(el.dataset.frames, 10) || 8,
+  size: parseFloat(el.dataset.size) || 160,
+  offset: parseInt(el.dataset.offset, 10) || 0,
+}));
+function syncSprites(tSec) {
+  const t = typeof tSec === 'number' ? tSec : M.tl.time();
+  const f = Math.floor(t * 30 + 1e-6);
+  const step = Math.floor(f / 3);
+  for (let i = 0; i < spriteEls.length; i++) {
+    const s = spriteEls[i];
+    const idx = ((step + s.offset) % s.frames + s.frames) % s.frames;
+    s.el.style.backgroundPosition = `${-idx * s.size}px 0px`;
+  }
+}
+M.tl.eventCallback('onUpdate', () => syncSprites(M.tl.time()));
+const _origSeek = window.__seek;
+window.__seek = async (t) => {
+  const res = _origSeek ? await _origSeek(t) : undefined;
+  syncSprites(t);
+  return res;
+};
+syncSprites(0);
+
+function tapKey(sel, at, dur = 4) {
+  M.kf(sel, 'backgroundColor', [[at, '#33403A'], [at, '#495B52'], [at + dur, '#495B52'], [at + dur, '#33403A']]);
+  M.kf(sel, 'y', [[at, 0], [at + 1, 3], [at + dur, 0]]);
+}
+
+/* =========================================================
+   ACT 1: HOOK (0..84)
+   ========================================================= */
+M.show('#s1', 0, 84);
+M.enter('#hk-1', { at: 2,  frames: 16, ease: 'snapSettle', from: { scale: 1.9, y: -60, rotation: -22 }, to: { rotation: -10 } });
+M.enter('#hk-2', { at: 10, frames: 16, ease: 'snapSettle', from: { scale: 1.9, y: -50, rotation: 20 },  to: { rotation: 9 } });
+M.enter('#hk-3', { at: 18, frames: 16, ease: 'snapSettle', from: { scale: 1.85, y: 60, rotation: -14 }, to: { rotation: -4 } });
+M.drift('#hk-1', { prop: 'y', from: 0, to: -18, start: 18, end: 84 });
+M.drift('#hk-2', { prop: 'y', from: 0, to: 16,  start: 26, end: 84 });
+M.drift('#hk-3', { prop: 'y', from: 0, to: -14, start: 34, end: 84 });
+
+M.words('#h1a', { at: 2, mech: 'rise', dist: 72, gaps: [4, 4], frames: 12, ease: 'softLand', fixedSlots: false });
+M.show('#h1a', 0, 40);
+M.cut(40, { hide: ['#h1a'], show: ['#h1b'], label: 'Hook claim flip' });
+M.words('#h1b', { at: 40, mech: 'rise', dist: 76, gaps: [4, 4, 4, 4], frames: 12, ease: 'snapSettle', fixedSlots: false });
+M.enter('#s1-sub', { at: 50, frames: 14, ease: 'softLand', from: { y: 24, opacity: 0 } });
+M.camera('#cam1', [[0, { scale: 1 }], [72, { scale: 1.05 }, 'glide'], [83, { scale: 1.18 }, 'accelExit']], { origin: '50% 50%' });
+
+/* =========================================================
+   ACT 2: PROOF #1 — Telex + Animated GIF send (84..234)
+   ========================================================= */
+M.cut(84, { hide: ['#s1'], show: ['#s23'] });
+M.show('#toolbar-row', 84, 136);
+M.show('#type-1', 84, 234);
+M.enter('#phone-wrap', { at: 84, frames: 16, ease: 'softLand', from: { y: 140, scale: 0.94 } });
+M.type('#type-1', { at: 94, style: 'fast', seed: 7, caret: '#compose-caret', caretGap: 4 });
+[94, 98, 102, 106, 110, 114, 120, 126, 132].forEach((f, i) => {
+  const keys = ['#k-i','#k-u','#k-sp','#k-a','#k-n','#k-h','#k-i','#k-l','#k-m'];
+  tapKey(keys[i], f);
+});
+
+M.cut(136, { hide: ['#toolbar-row'], show: ['#sug-1'], label: '58dp strip swaps to GIF & stickers' });
+M.enter('#sug-1', { at: 136, frames: 10, ease: 'softLand', from: { y: 18 } });
+
+M.camera('#cam23', [
+  [84,  { scale: 1.0,  y: 0 }],
+  [136, { scale: 1.03, y: -6 }, 'glide'],
+  [170, { scale: 1.14, y: -22 }, 'glide'],
+  [233, { scale: 1.12, y: -16 }, 'cruise'],
+  [244, { scale: 1.02, y: 18 }, 'glide'],
+  [359, { scale: 1.06, y: 10 }, 'cruise']
+], { origin: '960px 540px' });
+
+M.cursor('#cursor23', {
+  keys: [
+    [142, 1660, 980, 2.2, -20],
+    [160, 1060, 740, 1.35, -8],
+    [174, 624, 567, 1.0, 0]
+  ],
+  ease: 'glide'
+});
+M.press('#cursor23', '#sug1-hit', { at: 178, cursorDepth: 0.78, targetDepth: 0.84, lag: 1, frames: 4, release: true });
+M.show('#sent-1', 186, 360);
+M.enter('#sent-1', { at: 186, frames: 15, ease: 'snapSettle', from: { scale: 0.35, y: 60, rotation: -8 }, to: { rotation: 0 } });
+M.show('#gif-toast', 188, 234);
+M.enter('#gif-toast', { at: 188, frames: 10, ease: 'softLand', from: { y: 14, opacity: 0 } });
+M.mark(186, 'hit', 'Send animated GIF 1');
+
+/* =========================================================
+   ACT 3: PROOF #2 — Teencode & Negation (234..360)
+   ========================================================= */
+M.show('#s3-title', 234, 360);
+M.words('#s3-title', { at: 235, mech: 'rise', dist: 36, gaps: [4, 4, 4, 4], frames: 11, ease: 'softLand', fixedSlots: false });
+
+M.cut(234, { hide: ['#type-1', '#sug-1', '#gif-toast'], show: ['#type-2', '#toolbar-row'], label: 'Act 3 Teencode & Negation' });
+M.type('#type-2', { at: 246, style: 'fast', seed: 11, caret: '#compose-caret', caretGap: 4 });
+[246, 250, 254, 258, 264, 272, 278].forEach((f, i) => {
+  const keys = ['#k-k','#k-h','#k-u','#k-m','#k-c','#k-d','#k-a'];
+  tapKey(keys[i], f);
+});
+
+M.cut(286, { hide: ['#toolbar-row'], show: ['#sug-2'], label: '58dp strip swaps to sulky GIFs' });
+M.enter('#sug-2', { at: 286, frames: 10, ease: 'softLand', from: { y: 18 } });
+
+M.cursor('#cursor23', { keys: [[286, 624, 567, 1.0, 0], [306, 624, 567, 1.0, 0]], ease: 'glide' });
+M.press('#cursor23', '#sug2-hit', { at: 312, cursorDepth: 0.78, targetDepth: 0.84, lag: 1, frames: 4, release: true });
+M.show('#sent-2', 318, 360);
+M.enter('#sent-2', { at: 318, frames: 15, ease: 'snapSettle', from: { scale: 0.35, y: 60, rotation: 8 }, to: { rotation: 0 } });
+M.mark(318, 'hit', 'Send animated GIF 2');
+
+/* =========================================================
+   ACT 4: ZIP IMPORT + ADD / DELETE PACKS (360..510)
+   ========================================================= */
+M.cut(360, { hide: ['#s23', '#s3-title'], show: ['#s4'] });
+M.enter('#lib-panel', { at: 360, frames: 14, ease: 'softLand', from: { y: 50, scale: 0.96 } });
+
+// Cursor clicks "Nhập tệp ZIP" (#btn-zip center ~ x=1225, y=166)
+M.show('#lib-init-note', 360, 384);
+M.cursor('#cursor4', {
+  keys: [
+    [362, 1620, 740, 2.0, -18],
+    [376, 1230, 166, 1.0, 0],
+    [438, 1230, 166, 1.0, 0],
+    [462, 1412, 867, 1.0, 0],
+    [486, 1412, 740, 1.0, 0]
+  ],
+  ease: 'glide'
+});
+M.press('#cursor4', '#btn-zip', { at: 378, cursorDepth: 0.78, targetDepth: 0.88, lag: 1, frames: 4, release: true });
+
+// ZIP card + progress bar inside [data-ui="captured"]
+M.cut(384, { hide: ['#lib-init-note'], show: ['#zip-card', '#zip-state'], label: 'Start ZIP import' });
+M.show('#zip-card', 384, 510);
+M.show('#zip-state', 384, 418);
+M.show('#zip-state-done', 418, 510);
+M.enter('#zip-card', { at: 384, frames: 10, ease: 'softLand', from: { y: -18, opacity: 0 } });
+M.kf('#zip-bar-fill', 'scaleX', [[388, 0.04], [416, 1.0, 'softLand']]);
+
+// Import done -> show green banner + 3 pack rows
+M.cut(418, { hide: ['#zip-state'], show: ['#zip-state-done', '#lib-status'], label: 'ZIP import done' });
+M.show('#lib-status', 418, 474);
+M.enter('#lib-status', { at: 418, frames: 10, ease: 'softLand', from: { y: 12, opacity: 0 } });
+M.show('#pack-row-1', 420, 510);
+M.show('#pack-row-2', 423, 510);
+M.show('#pack-row-3', 426, 492);
+M.enter('#pack-row-1', { at: 420, frames: 12, ease: 'softLand', from: { y: 28, opacity: 0 } });
+M.enter('#pack-row-2', { at: 423, frames: 12, ease: 'softLand', from: { y: 28, opacity: 0 } });
+M.enter('#pack-row-3', { at: 426, frames: 12, ease: 'softLand', from: { y: 28, opacity: 0 } });
+
+// Camera drift + Delete pack 3
+M.camera('#cam4', [[360, { scale: 1.0 }], [442, { scale: 1.04 }, 'glide'], [509, { scale: 1.08, y: -16 }, 'glide']], { origin: '960px 540px' });
+M.press('#cursor4', '#btn-del-3', { at: 466, cursorDepth: 0.78, targetDepth: 0.85, lag: 1, frames: 4, release: true });
+M.exit('#pack-row-3', { at: 472, frames: 14, ease: 'accelExit', to: { x: 260, opacity: 0 }, hide: true });
+M.cut(474, { hide: ['#lib-status'], show: ['#lib-del-status'], label: 'Pack deleted status' });
+M.enter('#lib-del-status', { at: 474, frames: 10, ease: 'softLand', from: { y: 10, opacity: 0 } });
+M.mark(472, 'hit', 'Delete pack');
+
+/* =========================================================
+   ACT 5: EDIT STICKER KEYWORDS (510..630)
+   ========================================================= */
+M.cut(510, { hide: ['#s4'], show: ['#s5'] });
+M.enter('#tag-dialog', { at: 510, frames: 14, ease: 'snapSettle', from: { scale: 0.9, y: 40 } });
+M.hide('#chip-new-1', 510);
+M.hide('#chip-new-2', 510);
+M.hide('#td-saved-note', 510);
+
+M.type('#td-type', { at: 530, style: 'fast', seed: 19, caret: '#td-caret', caretGap: 4 });
+
+// Cursor moves to "Lưu" (#btn-td-save center: 400 + 1120 - 52 - 98 = 1370, 130 + 820 - 44 - 41 = 865)
+M.cursor('#cursor5', {
+  keys: [
+    [556, 1660, 1020, 2.0, -18],
+    [580, 1370, 865, 1.0, 0]
+  ],
+  ease: 'glide'
+});
+M.press('#cursor5', '#btn-td-save', { at: 586, cursorDepth: 0.78, targetDepth: 0.86, lag: 1, frames: 4, release: true });
+
+M.show('#chip-new-1', 592, 630);
+M.show('#chip-new-2', 596, 630);
+M.show('#td-saved-note', 594, 630);
+M.enter('#chip-new-1', { at: 592, frames: 10, ease: 'snapSettle', from: { scale: 0.6, opacity: 0 } });
+M.enter('#chip-new-2', { at: 596, frames: 10, ease: 'snapSettle', from: { scale: 0.6, opacity: 0 } });
+M.enter('#td-saved-note', { at: 594, frames: 10, ease: 'softLand', from: { x: -20, opacity: 0 } });
+M.camera('#cam5', [[510, { scale: 1.0 }], [629, { scale: 1.04 }, 'cruise']], { origin: '960px 540px' });
+M.mark(592, 'hit', 'Save edited keywords');
+
+/* =========================================================
+   ACT 6A: 4 REAL THEMES (630..690)
+   ========================================================= */
+M.cut(630, { hide: ['#s5'], show: ['#s6a', '#th-1'] });
+M.enter('#th-1 .theme-board', { at: 630, frames: 10, ease: 'snapSettle', from: { scale: 0.9, y: 34 } });
+M.drift('#th-1 .theme-board', { prop: 'scale', from: 1.0, to: 1.03, start: 640, end: 645 });
+
+M.cut(645, { hide: ['#th-1'], show: ['#th-2'], label: 'Theme Giay Kem' });
+M.enter('#th-2 .theme-board', { at: 645, frames: 8, ease: 'snapSettle', from: { scale: 0.96, x: 36 } });
+M.drift('#th-2 .theme-board', { prop: 'scale', from: 1.0, to: 1.03, start: 653, end: 660 });
+
+M.cut(660, { hide: ['#th-2'], show: ['#th-3'], label: 'Theme Anh Dao' });
+M.enter('#th-3 .theme-board', { at: 660, frames: 8, ease: 'snapSettle', from: { scale: 0.96, x: 36 } });
+M.drift('#th-3 .theme-board', { prop: 'scale', from: 1.0, to: 1.03, start: 668, end: 675 });
+
+M.cut(675, { hide: ['#th-3'], show: ['#th-4'], label: 'Theme Bien Dem' });
+M.enter('#th-4 .theme-board', { at: 675, frames: 8, ease: 'snapSettle', from: { scale: 0.96, x: 36 } });
+M.drift('#th-4 .theme-board', { prop: 'scale', from: 1.0, to: 1.03, start: 683, end: 690 });
+
+/* =========================================================
+   ACT 6B: 30 BUILT-IN + 200 EXTERNAL ZIP PACKS (690..756)
+   ========================================================= */
+M.cut(690, { hide: ['#s6a', '#th-4'], show: ['#s6b'] });
+M.count('#num-builtin', { at: 690, from: 1,  to: 30,  frames: 15, round: true, seed: 4 });
+M.count('#num-ext',     { at: 691, from: 10, to: 200, frames: 16, round: true, seed: 8 });
+M.enter('#dual-foot', { at: 698, frames: 12, ease: 'softLand', from: { y: 20, opacity: 0 } });
+M.kf('#band-top', 'x', [[690, 90], [755, -240, 'cruise']]);
+M.kf('#band-bot', 'x', [[690, -260], [755, 70, 'cruise']]);
+M.drift('#cam6b', { prop: 'scale', from: 0.98, to: 1.04, start: 690, end: 756 });
+
+/* =========================================================
+   ACT 7: CTA (756..840) — 2.80s = 10% <= 25%, end hold ~ 0.87s (f=814..840)
+   ========================================================= */
+M.cut(756, { hide: ['#s6b'], show: ['#s7'] });
+M.enter('#cta-icon',  { at: 756, frames: 20, ease: 'snapSettle', from: { scale: 2.5, y: -40 } });
+M.words('#cta-title', { at: 778, mech: 'rise', dist: 44, gaps: [5], frames: 14, ease: 'softLand', fixedSlots: false });
+M.enter('#cta-sub',   { at: 796, frames: 18, ease: 'softLand', from: { y: 36, opacity: 0 } });
+M.drift('#cta-box',   { prop: 'scale', from: 1.06, to: 1.0, start: 780, end: 814 });
+M.mark(758, 'logo', 'Sticker Keyboard resolve');
+
+window.__ready = Motion.loaded().then(() => {
+  syncSprites(0);
+  if (/selftest/.test(location.search)) Motion.selfTest(M, { samples: 24 });
+});
+</script>
+</body>
+</html>

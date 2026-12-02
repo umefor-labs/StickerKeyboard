@@ -1,0 +1,704 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "show",
+  "label": "#s1"
+ },
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "show",
+  "label": "#h1a"
+ },
+ {
+  "t": 0.0667,
+  "frame": 2,
+  "type": "enter",
+  "label": "#hk-1"
+ },
+ {
+  "t": 0.0667,
+  "frame": 2,
+  "type": "enter",
+  "label": "Gõ"
+ },
+ {
+  "t": 0.0667,
+  "frame": 2,
+  "type": "word",
+  "label": "Gõ"
+ },
+ {
+  "t": 0.2,
+  "frame": 6,
+  "type": "enter",
+  "label": "tiếng"
+ },
+ {
+  "t": 0.2,
+  "frame": 6,
+  "type": "word",
+  "label": "tiếng"
+ },
+ {
+  "t": 0.3333,
+  "frame": 10,
+  "type": "enter",
+  "label": "#hk-2"
+ },
+ {
+  "t": 0.3333,
+  "frame": 10,
+  "type": "enter",
+  "label": "Việt."
+ },
+ {
+  "t": 0.3333,
+  "frame": 10,
+  "type": "word",
+  "label": "Việt."
+ },
+ {
+  "t": 0.6,
+  "frame": 18,
+  "type": "enter",
+  "label": "#hk-3"
+ },
+ {
+  "t": 1.3333,
+  "frame": 40,
+  "type": "cut",
+  "label": "Hook claim flip"
+ },
+ {
+  "t": 1.3333,
+  "frame": 40,
+  "type": "enter",
+  "label": "Bật"
+ },
+ {
+  "t": 1.3333,
+  "frame": 40,
+  "type": "word",
+  "label": "Bật"
+ },
+ {
+  "t": 1.4667,
+  "frame": 44,
+  "type": "enter",
+  "label": "ngay"
+ },
+ {
+  "t": 1.4667,
+  "frame": 44,
+  "type": "word",
+  "label": "ngay"
+ },
+ {
+  "t": 1.6,
+  "frame": 48,
+  "type": "enter",
+  "label": "sticker"
+ },
+ {
+  "t": 1.6,
+  "frame": 48,
+  "type": "word",
+  "label": "sticker"
+ },
+ {
+  "t": 1.6667,
+  "frame": 50,
+  "type": "enter",
+  "label": "#s1-sub"
+ },
+ {
+  "t": 1.7333,
+  "frame": 52,
+  "type": "enter",
+  "label": "&"
+ },
+ {
+  "t": 1.7333,
+  "frame": 52,
+  "type": "word",
+  "label": "&"
+ },
+ {
+  "t": 1.8667,
+  "frame": 56,
+  "type": "enter",
+  "label": "GIF."
+ },
+ {
+  "t": 1.8667,
+  "frame": 56,
+  "type": "word",
+  "label": "GIF."
+ },
+ {
+  "t": 2.8,
+  "frame": 84,
+  "type": "cut",
+  "label": "hide #s1 show #s23"
+ },
+ {
+  "t": 2.8,
+  "frame": 84,
+  "type": "show",
+  "label": "#toolbar-row"
+ },
+ {
+  "t": 2.8,
+  "frame": 84,
+  "type": "show",
+  "label": "#type-1"
+ },
+ {
+  "t": 2.8,
+  "frame": 84,
+  "type": "enter",
+  "label": "#phone-wrap"
+ },
+ {
+  "t": 3.1333,
+  "frame": 94,
+  "type": "type",
+  "label": "start"
+ },
+ {
+  "t": 3.6,
+  "frame": 108,
+  "type": "type",
+  "label": "end"
+ },
+ {
+  "t": 4.5333,
+  "frame": 136,
+  "type": "cut",
+  "label": "58dp strip swaps to GIF & stickers"
+ },
+ {
+  "t": 4.5333,
+  "frame": 136,
+  "type": "enter",
+  "label": "#sug-1"
+ },
+ {
+  "t": 5.9333,
+  "frame": 178,
+  "type": "press",
+  "label": "#sug1-hit"
+ },
+ {
+  "t": 6.2,
+  "frame": 186,
+  "type": "show",
+  "label": "#sent-1"
+ },
+ {
+  "t": 6.2,
+  "frame": 186,
+  "type": "enter",
+  "label": "#sent-1"
+ },
+ {
+  "t": 6.2,
+  "frame": 186,
+  "type": "hit",
+  "label": "Send animated GIF 1"
+ },
+ {
+  "t": 6.2667,
+  "frame": 188,
+  "type": "show",
+  "label": "#gif-toast"
+ },
+ {
+  "t": 6.2667,
+  "frame": 188,
+  "type": "enter",
+  "label": "#gif-toast"
+ },
+ {
+  "t": 7.8,
+  "frame": 234,
+  "type": "show",
+  "label": "#s3-title"
+ },
+ {
+  "t": 7.8,
+  "frame": 234,
+  "type": "cut",
+  "label": "Act 3 Teencode & Negation"
+ },
+ {
+  "t": 7.8333,
+  "frame": 235,
+  "type": "enter",
+  "label": "Hiểu"
+ },
+ {
+  "t": 7.8333,
+  "frame": 235,
+  "type": "word",
+  "label": "Hiểu"
+ },
+ {
+  "t": 7.9667,
+  "frame": 239,
+  "type": "enter",
+  "label": "đúng"
+ },
+ {
+  "t": 7.9667,
+  "frame": 239,
+  "type": "word",
+  "label": "đúng"
+ },
+ {
+  "t": 8.1,
+  "frame": 243,
+  "type": "enter",
+  "label": "ngữ"
+ },
+ {
+  "t": 8.1,
+  "frame": 243,
+  "type": "word",
+  "label": "ngữ"
+ },
+ {
+  "t": 8.2,
+  "frame": 246,
+  "type": "type",
+  "label": "start"
+ },
+ {
+  "t": 8.2333,
+  "frame": 247,
+  "type": "enter",
+  "label": "cảnh"
+ },
+ {
+  "t": 8.2333,
+  "frame": 247,
+  "type": "word",
+  "label": "cảnh"
+ },
+ {
+  "t": 8.3667,
+  "frame": 251,
+  "type": "enter",
+  "label": "Việt."
+ },
+ {
+  "t": 8.3667,
+  "frame": 251,
+  "type": "word",
+  "label": "Việt."
+ },
+ {
+  "t": 8.5333,
+  "frame": 256,
+  "type": "type",
+  "label": "end"
+ },
+ {
+  "t": 9.5333,
+  "frame": 286,
+  "type": "cut",
+  "label": "58dp strip swaps to sulky GIFs"
+ },
+ {
+  "t": 9.5333,
+  "frame": 286,
+  "type": "enter",
+  "label": "#sug-2"
+ },
+ {
+  "t": 10.4,
+  "frame": 312,
+  "type": "press",
+  "label": "#sug2-hit"
+ },
+ {
+  "t": 10.6,
+  "frame": 318,
+  "type": "show",
+  "label": "#sent-2"
+ },
+ {
+  "t": 10.6,
+  "frame": 318,
+  "type": "enter",
+  "label": "#sent-2"
+ },
+ {
+  "t": 10.6,
+  "frame": 318,
+  "type": "hit",
+  "label": "Send animated GIF 2"
+ },
+ {
+  "t": 12,
+  "frame": 360,
+  "type": "cut",
+  "label": "hide #s23,#s3-title show #s4"
+ },
+ {
+  "t": 12,
+  "frame": 360,
+  "type": "enter",
+  "label": "#lib-panel"
+ },
+ {
+  "t": 12,
+  "frame": 360,
+  "type": "show",
+  "label": "#lib-init-note"
+ },
+ {
+  "t": 12.6,
+  "frame": 378,
+  "type": "press",
+  "label": "#btn-zip"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "cut",
+  "label": "Start ZIP import"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "show",
+  "label": "#zip-card"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "show",
+  "label": "#zip-state"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "enter",
+  "label": "#zip-card"
+ },
+ {
+  "t": 13.9333,
+  "frame": 418,
+  "type": "show",
+  "label": "#zip-state-done"
+ },
+ {
+  "t": 13.9333,
+  "frame": 418,
+  "type": "cut",
+  "label": "ZIP import done"
+ },
+ {
+  "t": 13.9333,
+  "frame": 418,
+  "type": "show",
+  "label": "#lib-status"
+ },
+ {
+  "t": 13.9333,
+  "frame": 418,
+  "type": "enter",
+  "label": "#lib-status"
+ },
+ {
+  "t": 14,
+  "frame": 420,
+  "type": "show",
+  "label": "#pack-row-1"
+ },
+ {
+  "t": 14,
+  "frame": 420,
+  "type": "enter",
+  "label": "#pack-row-1"
+ },
+ {
+  "t": 14.1,
+  "frame": 423,
+  "type": "show",
+  "label": "#pack-row-2"
+ },
+ {
+  "t": 14.1,
+  "frame": 423,
+  "type": "enter",
+  "label": "#pack-row-2"
+ },
+ {
+  "t": 14.2,
+  "frame": 426,
+  "type": "show",
+  "label": "#pack-row-3"
+ },
+ {
+  "t": 14.2,
+  "frame": 426,
+  "type": "enter",
+  "label": "#pack-row-3"
+ },
+ {
+  "t": 15.5333,
+  "frame": 466,
+  "type": "press",
+  "label": "#btn-del-3"
+ },
+ {
+  "t": 15.7333,
+  "frame": 472,
+  "type": "exit",
+  "label": "#pack-row-3"
+ },
+ {
+  "t": 15.7333,
+  "frame": 472,
+  "type": "hit",
+  "label": "Delete pack"
+ },
+ {
+  "t": 15.8,
+  "frame": 474,
+  "type": "cut",
+  "label": "Pack deleted status"
+ },
+ {
+  "t": 15.8,
+  "frame": 474,
+  "type": "enter",
+  "label": "#lib-del-status"
+ },
+ {
+  "t": 17,
+  "frame": 510,
+  "type": "cut",
+  "label": "hide #s4 show #s5"
+ },
+ {
+  "t": 17,
+  "frame": 510,
+  "type": "enter",
+  "label": "#tag-dialog"
+ },
+ {
+  "t": 17,
+  "frame": 510,
+  "type": "hide",
+  "label": "#chip-new-1"
+ },
+ {
+  "t": 17,
+  "frame": 510,
+  "type": "hide",
+  "label": "#chip-new-2"
+ },
+ {
+  "t": 17,
+  "frame": 510,
+  "type": "hide",
+  "label": "#td-saved-note"
+ },
+ {
+  "t": 17.6667,
+  "frame": 530,
+  "type": "type",
+  "label": "start"
+ },
+ {
+  "t": 18.2,
+  "frame": 546,
+  "type": "type",
+  "label": "end"
+ },
+ {
+  "t": 19.5333,
+  "frame": 586,
+  "type": "press",
+  "label": "#btn-td-save"
+ },
+ {
+  "t": 19.7333,
+  "frame": 592,
+  "type": "show",
+  "label": "#chip-new-1"
+ },
+ {
+  "t": 19.7333,
+  "frame": 592,
+  "type": "enter",
+  "label": "#chip-new-1"
+ },
+ {
+  "t": 19.7333,
+  "frame": 592,
+  "type": "hit",
+  "label": "Save edited keywords"
+ },
+ {
+  "t": 19.8,
+  "frame": 594,
+  "type": "show",
+  "label": "#td-saved-note"
+ },
+ {
+  "t": 19.8,
+  "frame": 594,
+  "type": "enter",
+  "label": "#td-saved-note"
+ },
+ {
+  "t": 19.8667,
+  "frame": 596,
+  "type": "show",
+  "label": "#chip-new-2"
+ },
+ {
+  "t": 19.8667,
+  "frame": 596,
+  "type": "enter",
+  "label": "#chip-new-2"
+ },
+ {
+  "t": 21,
+  "frame": 630,
+  "type": "cut",
+  "label": "hide #s5 show #s6a,#th-1"
+ },
+ {
+  "t": 21,
+  "frame": 630,
+  "type": "enter",
+  "label": ".theme-board"
+ },
+ {
+  "t": 21.5,
+  "frame": 645,
+  "type": "cut",
+  "label": "Theme Giay Kem"
+ },
+ {
+  "t": 21.5,
+  "frame": 645,
+  "type": "enter",
+  "label": ".theme-board"
+ },
+ {
+  "t": 22,
+  "frame": 660,
+  "type": "cut",
+  "label": "Theme Anh Dao"
+ },
+ {
+  "t": 22,
+  "frame": 660,
+  "type": "enter",
+  "label": ".theme-board"
+ },
+ {
+  "t": 22.5,
+  "frame": 675,
+  "type": "cut",
+  "label": "Theme Bien Dem"
+ },
+ {
+  "t": 22.5,
+  "frame": 675,
+  "type": "enter",
+  "label": ".theme-board"
+ },
+ {
+  "t": 23,
+  "frame": 690,
+  "type": "cut",
+  "label": "hide #s6a,#th-4 show #s6b"
+ },
+ {
+  "t": 23,
+  "frame": 690,
+  "type": "count",
+  "label": "start 1"
+ },
+ {
+  "t": 23.0333,
+  "frame": 691,
+  "type": "count",
+  "label": "start 10"
+ },
+ {
+  "t": 23.2667,
+  "frame": 698,
+  "type": "enter",
+  "label": "#dual-foot"
+ },
+ {
+  "t": 23.5,
+  "frame": 705,
+  "type": "count",
+  "label": "land 30"
+ },
+ {
+  "t": 23.5667,
+  "frame": 707,
+  "type": "count",
+  "label": "land 200"
+ },
+ {
+  "t": 25.2,
+  "frame": 756,
+  "type": "cut",
+  "label": "hide #s6b show #s7"
+ },
+ {
+  "t": 25.2,
+  "frame": 756,
+  "type": "enter",
+  "label": "#cta-icon"
+ },
+ {
+  "t": 25.2667,
+  "frame": 758,
+  "type": "logo",
+  "label": "Sticker Keyboard resolve"
+ },
+ {
+  "t": 25.9333,
+  "frame": 778,
+  "type": "enter",
+  "label": "Sticker"
+ },
+ {
+  "t": 25.9333,
+  "frame": 778,
+  "type": "word",
+  "label": "Sticker"
+ },
+ {
+  "t": 26.1,
+  "frame": 783,
+  "type": "enter",
+  "label": "Keyboard"
+ },
+ {
+  "t": 26.1,
+  "frame": 783,
+  "type": "word",
+  "label": "Keyboard"
+ },
+ {
+  "t": 26.5333,
+  "frame": 796,
+  "type": "enter",
+  "label": "#cta-sub"
+ }
+]

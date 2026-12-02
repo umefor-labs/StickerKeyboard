@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sticker Keyboard</string>
+    <string name="ime_subtype">Tiếng Việt · Telex</string>
+    <string name="import_share_label">Lưu vào thư viện sticker</string>
+</resources>
